@@ -1,0 +1,197 @@
+{
+  "provider": "gpt-live-1.1",
+  "session_id": "live_u0_EwEbap3oMbWXvYhSS0orbMTOwUufAiye",
+  "usage": {
+    "seconds": 123.0
+  },
+  "backend": {
+    "model": "gpt-6-luna",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "image_detail": "high"
+  },
+  "backend_usage": [
+    {
+      "response_id": "resp_088e1b5dbb674e86006b246772ef1c87d1b511b0dd48b1efbd",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 2464,
+        "input_tokens_details": {
+          "cached_tokens": 1121,
+          "cache_write_tokens": 1214,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 1214,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 111,
+        "output_tokens_details": {
+          "reasoning_tokens": 69
+        },
+        "total_tokens": 2575
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b24677b931887d1bb37aa1f14f834ff",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 3265,
+        "input_tokens_details": {
+          "cached_tokens": 2335,
+          "cache_write_tokens": 927,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 927,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 982,
+        "output_tokens_details": {
+          "reasoning_tokens": 887
+        },
+        "total_tokens": 4247
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b246783da1887d194bb74277b905b0f",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 4367,
+        "input_tokens_details": {
+          "cached_tokens": 3262,
+          "cache_write_tokens": 1102,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 1102,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 78,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 4445
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b24678ce2e087d1aad5db9034ee5118",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 5109,
+        "input_tokens_details": {
+          "cached_tokens": 4364,
+          "cache_write_tokens": 742,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 742,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 162,
+        "output_tokens_details": {
+          "reasoning_tokens": 78
+        },
+        "total_tokens": 5271
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b24679ab8a887d19be6e3ca38a0927e",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 6504,
+        "input_tokens_details": {
+          "cached_tokens": 5106,
+          "cache_write_tokens": 1395,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 1395,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 6571
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b2467a5369887d1ab2032da0ef341e3",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 7239,
+        "input_tokens_details": {
+          "cached_tokens": 6501,
+          "cache_write_tokens": 735,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 735,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 100
+        },
+        "total_tokens": 7406
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b2467b0efcc87d1a5e5874a52abfd5d",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 7514,
+        "input_tokens_details": {
+          "cached_tokens": 7236,
+          "cache_write_tokens": 275,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 275,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 374,
+        "output_tokens_details": {
+          "reasoning_tokens": 293
+        },
+        "total_tokens": 7888
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b2467cdecf087d182f632ddd0989c61",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 8135,
+        "input_tokens_details": {
+          "cached_tokens": 7511,
+          "cache_write_tokens": 621,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 621,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 273,
+        "output_tokens_details": {
+          "reasoning_tokens": 128
+        },
+        "total_tokens": 8408
+      }
+    },
+    {
+      "response_id": "resp_088e1b5dbb674e86006b2467d0dac087d1831fc3ad0808ffe3",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input_tokens": 8437,
+        "input_tokens_details": {
+          "cached_tokens": 8132,
+          "cache_write_tokens": 302,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 302,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 106,
+        "output_tokens_details": {
+          "reasoning_tokens": 45
+        },
+        "total_tokens": 8543
+      }
+    }
+  ],
+  "images_sent": 2
+}

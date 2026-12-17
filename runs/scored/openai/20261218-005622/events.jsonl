@@ -1,0 +1,402 @@
+{"t": 0.05, "type": "run_start", "provider": "openai", "utc": "2026-12-17T22:56:22+00:00"}
+{"t": 0.717, "type": "session_started", "provider": "gpt-live-1.1", "session_id": "live_u0_EwEgZp3oNMvi0l8kntbOMHV47zdWJnai", "backend": {"model": "gpt-6-luna", "reasoning": {"effort": "medium"}, "image_detail": "high"}, "transport": "websocket", "delegation": "responses"}
+{"t": 0.723, "type": "frame_queued", "n": 1, "bytes": 96278}
+{"t": 0.724, "type": "frame_changed", "screen": "initial", "sha1": "06dd0f71f0"}
+{"t": 1.447, "type": "transcript", "source": "model", "text": " Hey\u2014", "start_ms": 600}
+{"t": 1.574, "type": "transcript", "source": "model", "text": "what", "start_ms": 800}
+{"t": 1.992, "type": "transcript", "source": "model", "text": " would", "start_ms": 1400}
+{"t": 2.189, "type": "transcript", "source": "model", "text": " you like", "start_ms": 1600}
+{"t": 2.401, "type": "transcript", "source": "model", "text": " to check", "start_ms": 1800}
+{"t": 2.564, "type": "transcript", "source": "model", "text": "?", "start_ms": 2000}
+{"t": 8.187, "type": "transcript", "source": "user", "text": " Hi", "start_ms": 7600}
+{"t": 8.377, "type": "transcript", "source": "model", "text": " Hi.", "start_ms": 7800}
+{"t": 9.497, "type": "transcript", "source": "user", "text": " I'm sharing", "start_ms": 9000}
+{"t": 9.661, "type": "transcript", "source": "user", "text": " our", "start_ms": 9200}
+{"t": 10.064, "type": "transcript", "source": "user", "text": " online", "start_ms": 9600}
+{"t": 10.456, "type": "transcript", "source": "user", "text": " retail", "start_ms": 10000}
+{"t": 11.163, "type": "transcript", "source": "user", "text": " dashboard", "start_ms": 10600}
+{"t": 11.164, "type": "transcript", "source": "model", "text": " Okay.", "start_ms": 10600}
+{"t": 12.313, "type": "transcript", "source": "user", "text": " Looking", "start_ms": 11800}
+{"t": 12.476, "type": "transcript", "source": "user", "text": " at the", "start_ms": 12000}
+{"t": 12.904, "type": "transcript", "source": "user", "text": " markets", "start_ms": 12400}
+{"t": 13.061, "type": "transcript", "source": "user", "text": " on", "start_ms": 12600}
+{"t": 13.654, "type": "transcript", "source": "user", "text": " screen", "start_ms": 13200}
+{"t": 14.285, "type": "transcript", "source": "user", "text": ", which", "start_ms": 13800}
+{"t": 14.511, "type": "transcript", "source": "user", "text": " one", "start_ms": 14000}
+{"t": 14.727, "type": "transcript", "source": "user", "text": " should", "start_ms": 14200}
+{"t": 14.857, "type": "transcript", "source": "user", "text": " we", "start_ms": 14400}
+{"t": 15.342, "type": "transcript", "source": "user", "text": " focus", "start_ms": 14800}
+{"t": 15.502, "type": "transcript", "source": "user", "text": " our", "start_ms": 15000}
+{"t": 15.621, "type": "usage", "usage": {"seconds": 15.0}}
+{"t": 15.65, "type": "transcript", "source": "user", "text": " next", "start_ms": 15200}
+{"t": 16.309, "type": "transcript", "source": "user", "text": " campaign", "start_ms": 15800}
+{"t": 16.589, "type": "transcript", "source": "user", "text": " on", "start_ms": 16000}
+{"t": 16.754, "type": "transcript", "source": "model", "text": " Sure,", "start_ms": 16200}
+{"t": 16.807, "type": "delegation", "delegation": {"id": "item_EwEgpMBfhNF9nz1Ne0Prs", "target": "responses", "type": "delegation", "response_id": "resp_00fd013418702a86006b2468a75af087d1a61952fbfdf84f61"}, "event_id": "event_EwEgpWYe09WPZK3mkYJ4f", "offset_ms": 16000}
+{"t": 16.807, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 16.808, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 17.12, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.046, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.108, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.172, "type": "transcript", "source": "user", "text": " Please check", "start_ms": 17600}
+{"t": 18.244, "type": "backend_event", "inner_type": "response.function_call_arguments.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.245, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.245, "type": "tool_call", "call_id": "call_e6156fb03a174ddbaa4c496306d222a5", "name": "compare_markets", "arguments": "{\"start_date\":\"2011-03-01\",\"end_date\":\"2011-05-31\",\"exclude_countries\":[]}", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.245, "type": "tool_start", "call_id": "call_e6156fb03a174ddbaa4c496306d222a5", "name": "compare_markets", "arguments": {"start_date": "2011-03-01", "end_date": "2011-05-31", "exclude_countries": []}, "task_version": 0}
+{"t": 18.366, "type": "transcript", "source": "user", "text": " the", "start_ms": 17800}
+{"t": 18.43, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.431, "type": "backend_usage", "usage": {"input_tokens": 2495, "input_tokens_details": {"cached_tokens": 1121, "cache_write_tokens": 1245, "cache_write_tokens_details": {"ttl_30m_tokens": 1245, "ttl_12h_tokens": 0}}, "output_tokens": 193, "output_tokens_details": {"reasoning_tokens": 151}, "total_tokens": 2688}, "model": "gpt-6-luna"}
+{"t": 18.431, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 18.784, "type": "transcript", "source": "user", "text": " actual", "start_ms": 18200}
+{"t": 19.369, "type": "transcript", "source": "user", "text": " transaction", "start_ms": 18800}
+{"t": 19.76, "type": "transcript", "source": "model", "text": " Okay.", "start_ms": 19200}
+{"t": 20.009, "type": "transcript", "source": "user", "text": " data", "start_ms": 19400}
+{"t": 20.551, "type": "transcript", "source": "user", "text": ", not", "start_ms": 20000}
+{"t": 20.713, "type": "transcript", "source": "user", "text": " just", "start_ms": 20200}
+{"t": 20.854, "type": "transcript", "source": "user", "text": " the", "start_ms": 20400}
+{"t": 21.201, "type": "user_turn", "turn": "u1_ask", "sent_start": 6.8, "speech_onset": 6.92, "speech_end": 20.5, "task_version": 0}
+{"t": 21.381, "type": "transcript", "source": "user", "text": " chart", "start_ms": 20800}
+{"t": 21.381, "type": "transcript", "source": "model", "text": " Got it", "start_ms": 20800}
+{"t": 21.608, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 21000}
+{"t": 22.085, "type": "transcript", "source": "model", "text": " I\u2019ll", "start_ms": 21400}
+{"t": 22.301, "type": "transcript", "source": "model", "text": " check", "start_ms": 21600}
+{"t": 22.478, "type": "transcript", "source": "model", "text": " the actual", "start_ms": 21800}
+{"t": 22.631, "type": "transcript", "source": "model", "text": " transactions.", "start_ms": 22000}
+{"t": 24.276, "type": "tool_end", "call_id": "call_e6156fb03a174ddbaa4c496306d222a5", "name": "compare_markets", "is_error": false, "superseded": true, "result": {"period": "2011-03-01 to 2011-05-31", "excluded": [], "currency": "GBP", "markets": [{"country": "United Kingdom", "net_sales": 1606276.06, "gross_sales": 1654927.33, "canceled_value": 48651.27, "cancellation_rate_pct": 2.94, "sales_invoices": 3968, "customers": 1810}, {"country": "Netherlands", "net_sales": 54035.93, "gross_sales": 54035.93, "canceled_value": 0.0, "cancellation_rate_pct": 0.0, "sales_invoices": 22, "customers": 6}, {"country": "Germany", "net_sales": 46845.24, "gross_sales": 47359.18, "canceled_value": 513.94, "cancellation_rate_pct": 1.09, "sales_invoices": 94, "customers": 43}, {"country": "EIRE", "net_sales": 43220.04, "gross_sales": 43347.39, "canceled_value": 127.35, "cancellation_rate_pct": 0.29, "sales_invoices": 54, "customers": 3}, {"country": "France", "net_sales": 33493.19, "gross_sales": 33750.74, "canceled_value": 257.55, "cancellation_rate_pct": 0.76, "sales_invoices": 74, "customers": 40}, {"country": "Australia", "net_sales": 30667.2, "gross_sales": 31284.0, "canceled_value": 616.8, "cancellation_rate_pct": 1.97, "sales_invoices": 8, "customers": 5}, {"country": "Spain", "net_sales": 9081.9, "gross_sales": 9118.4, "canceled_value": 36.5, "cancellation_rate_pct": 0.4, "sales_invoices": 15, "customers": 11}, {"country": "Sweden", "net_sales": 7774.66, "gross_sales": 7971.66, "canceled_value": 197.0, "cancellation_rate_pct": 2.47, "sales_invoices": 8, "customers": 4}, {"country": "Belgium", "net_sales": 7216.73, "gross_sales": 7269.86, "canceled_value": 53.13, "cancellation_rate_pct": 0.73, "sales_invoices": 24, "customers": 14}, {"country": "Switzerland", "net_sales": 6499.63, "gross_sales": 6797.18, "canceled_value": 297.55, "cancellation_rate_pct": 4.38, "sales_invoices": 10, "customers": 7}], "note": "The user changed the request after this query started. Check whether these filters still match the current request."}, "task_version_now": 1}
+{"t": 24.278, "type": "transcript", "source": "user", "text": " Actually", "start_ms": 23800}
+{"t": 24.408, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 24.408, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 24.668, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 25.058, "type": "transcript", "source": "user", "text": ", wait", "start_ms": 24600}
+{"t": 26.123, "type": "transcript", "source": "user", "text": ". Leave", "start_ms": 25600}
+{"t": 26.33, "type": "transcript", "source": "user", "text": " the", "start_ms": 25800}
+{"t": 26.477, "type": "transcript", "source": "user", "text": " UK", "start_ms": 26000}
+{"t": 26.862, "type": "transcript", "source": "user", "text": " out of", "start_ms": 26400}
+{"t": 26.952, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.008, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.135, "type": "backend_event", "inner_type": "response.function_call_arguments.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.136, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.136, "type": "tool_call", "call_id": "call_ca6e38904ab84147b645d88f2004fc7a", "name": "get_market_detail", "arguments": "{\"country\":\"United Kingdom\",\"start_date\":\"2011-03-01\",\"end_date\":\"2011-05-31\"}", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.136, "type": "tool_start", "call_id": "call_ca6e38904ab84147b645d88f2004fc7a", "name": "get_market_detail", "arguments": {"country": "United Kingdom", "start_date": "2011-03-01", "end_date": "2011-05-31"}, "task_version": 1}
+{"t": 27.263, "type": "transcript", "source": "user", "text": " this", "start_ms": 26800}
+{"t": 27.324, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 27.325, "type": "backend_usage", "usage": {"input_tokens": 3378, "input_tokens_details": {"cached_tokens": 2366, "cache_write_tokens": 1009, "cache_write_tokens_details": {"ttl_30m_tokens": 1009, "ttl_12h_tokens": 0}}, "output_tokens": 409, "output_tokens_details": {"reasoning_tokens": 367}, "total_tokens": 3787}, "model": "gpt-6-luna"}
+{"t": 27.325, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 28.287, "type": "transcript", "source": "user", "text": ". I", "start_ms": 27800}
+{"t": 28.465, "type": "transcript", "source": "user", "text": " only", "start_ms": 28000}
+{"t": 28.869, "type": "transcript", "source": "user", "text": " want", "start_ms": 28400}
+{"t": 29.164, "type": "tool_end", "call_id": "call_ca6e38904ab84147b645d88f2004fc7a", "name": "get_market_detail", "is_error": false, "superseded": false, "result": {"period": "2011-03-01 to 2011-05-31", "currency": "GBP", "country": "United Kingdom", "gross_sales": 1654927.33, "canceled_value": 48651.27, "net_sales": 1606276.06, "cancellation_rate_pct": 2.94, "sales_invoices": 3968, "canceled_invoices": 696, "customers": 1810, "top_customer_share_pct": 2.1}, "task_version_now": 1}
+{"t": 29.3, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 29.301, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 29.466, "type": "transcript", "source": "user", "text": " international", "start_ms": 29000}
+{"t": 29.511, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 30.102, "type": "user_turn", "turn": "u2_exclude_uk", "sent_start": 22.801, "speech_onset": 22.901, "speech_end": 29.381, "task_version": 1}
+{"t": 30.245, "type": "transcript", "source": "user", "text": " markets", "start_ms": 29800}
+{"t": 30.618, "type": "usage", "usage": {"seconds": 30.0}}
+{"t": 32.641, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 32.663, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 32.663, "type": "backend_event", "inner_type": "response.content_part.added", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.13, "type": "backend_event", "inner_type": "response.output_text.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.13, "type": "backend_event", "inner_type": "response.content_part.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.131, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.296, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.297, "type": "backend_usage", "usage": {"input_tokens": 3911, "input_tokens_details": {"cached_tokens": 3375, "cache_write_tokens": 533, "cache_write_tokens_details": {"ttl_30m_tokens": 533, "ttl_12h_tokens": 0}}, "output_tokens": 565, "output_tokens_details": {"reasoning_tokens": 481}, "total_tokens": 4476}, "model": "gpt-6-luna"}
+{"t": 33.297, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEgpMBfhNF9nz1Ne0Prs"}
+{"t": 33.512, "type": "delegation", "delegation": {"id": "item_EwEh6WKpCjstgufpbq77S", "target": "responses", "type": "delegation", "response_id": "resp_00fd013418702a86006b2468b8112487d1b0da86729fc8c92b"}, "event_id": "event_EwEh6Qxnrp6JMxsih0ozE", "offset_ms": 30600}
+{"t": 33.513, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 33.513, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 33.764, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 33.887, "type": "transcript", "source": "model", "text": " Thanks for", "start_ms": 33200}
+{"t": 34.043, "type": "transcript", "source": "model", "text": " the", "start_ms": 33400}
+{"t": 34.194, "type": "transcript", "source": "model", "text": " clarification", "start_ms": 33600}
+{"t": 34.334, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.399, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.536, "type": "backend_event", "inner_type": "response.function_call_arguments.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.536, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.536, "type": "tool_call", "call_id": "call_a1333802f41b482aa2b729a3fef6eb5f", "name": "compare_markets", "arguments": "{\"start_date\":\"2011-03-01\",\"end_date\":\"2011-05-31\",\"exclude_countries\":[\"United Kingdom\"]}", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.536, "type": "tool_start", "call_id": "call_a1333802f41b482aa2b729a3fef6eb5f", "name": "compare_markets", "arguments": {"start_date": "2011-03-01", "end_date": "2011-05-31", "exclude_countries": ["United Kingdom"]}, "task_version": 1}
+{"t": 34.722, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.722, "type": "backend_usage", "usage": {"input_tokens": 4597, "input_tokens_details": {"cached_tokens": 3908, "cache_write_tokens": 686, "cache_write_tokens_details": {"ttl_30m_tokens": 686, "ttl_12h_tokens": 0}}, "output_tokens": 123, "output_tokens_details": {"reasoning_tokens": 78}, "total_tokens": 4720}, "model": "gpt-6-luna"}
+{"t": 34.722, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 34.765, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 34200}
+{"t": 35.185, "type": "transcript", "source": "model", "text": " I\u2019ll", "start_ms": 34600}
+{"t": 35.375, "type": "transcript", "source": "model", "text": " apply", "start_ms": 34800}
+{"t": 35.785, "type": "transcript", "source": "model", "text": " that change", "start_ms": 35200}
+{"t": 35.957, "type": "transcript", "source": "model", "text": ".", "start_ms": 35400}
+{"t": 40.578, "type": "tool_end", "call_id": "call_a1333802f41b482aa2b729a3fef6eb5f", "name": "compare_markets", "is_error": false, "superseded": false, "result": {"period": "2011-03-01 to 2011-05-31", "excluded": ["United Kingdom"], "currency": "GBP", "markets": [{"country": "Netherlands", "net_sales": 54035.93, "gross_sales": 54035.93, "canceled_value": 0.0, "cancellation_rate_pct": 0.0, "sales_invoices": 22, "customers": 6}, {"country": "Germany", "net_sales": 46845.24, "gross_sales": 47359.18, "canceled_value": 513.94, "cancellation_rate_pct": 1.09, "sales_invoices": 94, "customers": 43}, {"country": "EIRE", "net_sales": 43220.04, "gross_sales": 43347.39, "canceled_value": 127.35, "cancellation_rate_pct": 0.29, "sales_invoices": 54, "customers": 3}, {"country": "France", "net_sales": 33493.19, "gross_sales": 33750.74, "canceled_value": 257.55, "cancellation_rate_pct": 0.76, "sales_invoices": 74, "customers": 40}, {"country": "Australia", "net_sales": 30667.2, "gross_sales": 31284.0, "canceled_value": 616.8, "cancellation_rate_pct": 1.97, "sales_invoices": 8, "customers": 5}, {"country": "Spain", "net_sales": 9081.9, "gross_sales": 9118.4, "canceled_value": 36.5, "cancellation_rate_pct": 0.4, "sales_invoices": 15, "customers": 11}, {"country": "Sweden", "net_sales": 7774.66, "gross_sales": 7971.66, "canceled_value": 197.0, "cancellation_rate_pct": 2.47, "sales_invoices": 8, "customers": 4}, {"country": "Belgium", "net_sales": 7216.73, "gross_sales": 7269.86, "canceled_value": 53.13, "cancellation_rate_pct": 0.73, "sales_invoices": 24, "customers": 14}, {"country": "Switzerland", "net_sales": 6499.63, "gross_sales": 6797.18, "canceled_value": 297.55, "cancellation_rate_pct": 4.38, "sales_invoices": 10, "customers": 7}, {"country": "Japan", "net_sales": 6228.79, "gross_sales": 7948.85, "canceled_value": 1720.06, "cancellation_rate_pct": 21.64, "sales_invoices": 6, "customers": 4}]}, "task_version_now": 1}
+{"t": 40.725, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 40.725, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 40.996, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.378, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.388, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.389, "type": "backend_event", "inner_type": "response.content_part.added", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.816, "type": "backend_event", "inner_type": "response.output_text.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.818, "type": "backend_event", "inner_type": "response.content_part.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.818, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.985, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 41.985, "type": "backend_usage", "usage": {"input_tokens": 5384, "input_tokens_details": {"cached_tokens": 4594, "cache_write_tokens": 787, "cache_write_tokens_details": {"ttl_30m_tokens": 787, "ttl_12h_tokens": 0}}, "output_tokens": 154, "output_tokens_details": {"reasoning_tokens": 78}, "total_tokens": 5538}, "model": "gpt-6-luna"}
+{"t": 41.985, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEh6WKpCjstgufpbq77S"}
+{"t": 42.632, "type": "transcript", "source": "model", "text": " Excluding", "start_ms": 42000}
+{"t": 42.979, "type": "transcript", "source": "model", "text": " the", "start_ms": 42400}
+{"t": 43.175, "type": "transcript", "source": "model", "text": " UK,", "start_ms": 42600}
+{"t": 43.763, "type": "transcript", "source": "model", "text": " Germany", "start_ms": 43200}
+{"t": 44.399, "type": "transcript", "source": "model", "text": " looks", "start_ms": 43800}
+{"t": 44.594, "type": "transcript", "source": "model", "text": " strongest", "start_ms": 44000}
+{"t": 44.993, "type": "transcript", "source": "model", "text": " on", "start_ms": 44400}
+{"t": 45.181, "type": "transcript", "source": "model", "text": " transactions,", "start_ms": 44600}
+{"t": 45.631, "type": "usage", "usage": {"seconds": 45.0}}
+{"t": 46.196, "type": "transcript", "source": "model", "text": " with", "start_ms": 45600}
+{"t": 46.365, "type": "transcript", "source": "model", "text": " the highest", "start_ms": 45800}
+{"t": 46.786, "type": "transcript", "source": "model", "text": " net", "start_ms": 46200}
+{"t": 47.013, "type": "transcript", "source": "model", "text": " sales", "start_ms": 46400}
+{"t": 47.345, "type": "transcript", "source": "model", "text": " among", "start_ms": 46800}
+{"t": 47.818, "type": "transcript", "source": "model", "text": " markets", "start_ms": 47200}
+{"t": 48.18, "type": "transcript", "source": "model", "text": " meeting", "start_ms": 47600}
+{"t": 48.583, "type": "transcript", "source": "model", "text": " the thirty", "start_ms": 48000}
+{"t": 48.777, "type": "transcript", "source": "model", "text": "-invoice", "start_ms": 48200}
+{"t": 49.177, "type": "transcript", "source": "model", "text": " minimum,", "start_ms": 48600}
+{"t": 50.048, "type": "transcript", "source": "model", "text": " and", "start_ms": 49400}
+{"t": 50.201, "type": "transcript", "source": "model", "text": " a low", "start_ms": 49600}
+{"t": 50.381, "type": "transcript", "source": "model", "text": " cancellation", "start_ms": 49800}
+{"t": 51.013, "type": "transcript", "source": "model", "text": " rate.", "start_ms": 50400}
+{"t": 53.609, "type": "screen_switch", "to": "final"}
+{"t": 53.776, "type": "frame_queued", "n": 2, "bytes": 97205}
+{"t": 53.776, "type": "frame_changed", "screen": "final", "sha1": "a32ba44386"}
+{"t": 57.059, "type": "transcript", "source": "user", "text": " Okay", "start_ms": 56600}
+{"t": 57.699, "type": "transcript", "source": "user", "text": ". I've", "start_ms": 57200}
+{"t": 57.849, "type": "transcript", "source": "user", "text": " just", "start_ms": 57400}
+{"t": 58.316, "type": "transcript", "source": "user", "text": " changed", "start_ms": 57800}
+{"t": 58.466, "type": "transcript", "source": "user", "text": " the", "start_ms": 58000}
+{"t": 58.904, "type": "transcript", "source": "user", "text": " period on", "start_ms": 58400}
+{"t": 59.051, "type": "transcript", "source": "user", "text": " the", "start_ms": 58600}
+{"t": 59.65, "type": "transcript", "source": "user", "text": " dashboard", "start_ms": 59200}
+{"t": 60.619, "type": "usage", "usage": {"seconds": 60.0}}
+{"t": 60.689, "type": "transcript", "source": "user", "text": ". Use", "start_ms": 60200}
+{"t": 60.865, "type": "transcript", "source": "user", "text": " the", "start_ms": 60400}
+{"t": 61.324, "type": "transcript", "source": "user", "text": " period", "start_ms": 60800}
+{"t": 61.464, "type": "transcript", "source": "user", "text": " that\u2019s", "start_ms": 61000}
+{"t": 61.866, "type": "transcript", "source": "user", "text": " showing", "start_ms": 61400}
+{"t": 62.275, "type": "transcript", "source": "user", "text": " now", "start_ms": 61800}
+{"t": 62.708, "type": "transcript", "source": "user", "text": ", and", "start_ms": 62200}
+{"t": 62.906, "type": "transcript", "source": "user", "text": " tell", "start_ms": 62400}
+{"t": 63.108, "type": "transcript", "source": "user", "text": " me", "start_ms": 62600}
+{"t": 63.264, "type": "transcript", "source": "user", "text": " which", "start_ms": 62800}
+{"t": 64.105, "type": "transcript", "source": "user", "text": " international", "start_ms": 63600}
+{"t": 64.255, "type": "transcript", "source": "user", "text": " market", "start_ms": 63800}
+{"t": 64.802, "type": "user_turn", "turn": "u3_period", "sent_start": 55.701, "speech_onset": 55.801, "speech_end": 64.121, "task_version": 2}
+{"t": 65.006, "type": "transcript", "source": "user", "text": " leads", "start_ms": 64400}
+{"t": 65.221, "type": "transcript", "source": "model", "text": " Sure", "start_ms": 64600}
+{"t": 65.3, "type": "delegation", "delegation": {"id": "item_EwEhb6FpNVf2Ot4DjMWrw", "target": "responses", "type": "delegation", "response_id": "resp_00fd013418702a86006b2468d7c5b487d199f9dfb18413a498"}, "event_id": "event_EwEhcsLrqv9bQzmnX4etk", "offset_ms": 64400}
+{"t": 65.3, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 65.301, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 65.6, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 65000}
+{"t": 65.799, "type": "transcript", "source": "model", "text": " I\u2019ll", "start_ms": 65200}
+{"t": 66.033, "type": "transcript", "source": "model", "text": " use", "start_ms": 65400}
+{"t": 66.23, "type": "transcript", "source": "model", "text": " the", "start_ms": 65600}
+{"t": 66.427, "type": "transcript", "source": "model", "text": " new period", "start_ms": 65800}
+{"t": 66.6, "type": "transcript", "source": "model", "text": ".", "start_ms": 66000}
+{"t": 66.86, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.1, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.163, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.356, "type": "backend_event", "inner_type": "response.function_call_arguments.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.357, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.357, "type": "tool_call", "call_id": "call_41152b619a9c498a8aa382bb236e9d88", "name": "compare_markets", "arguments": "{\"start_date\":\"2011-09-01\",\"end_date\":\"2011-11-30\",\"exclude_countries\":[\"United Kingdom\"]}", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.357, "type": "tool_start", "call_id": "call_41152b619a9c498a8aa382bb236e9d88", "name": "compare_markets", "arguments": {"start_date": "2011-09-01", "end_date": "2011-11-30", "exclude_countries": ["United Kingdom"]}, "task_version": 2}
+{"t": 67.494, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 67.494, "type": "backend_usage", "usage": {"input_tokens": 6794, "input_tokens_details": {"cached_tokens": 5381, "cache_write_tokens": 1410, "cache_write_tokens_details": {"ttl_30m_tokens": 1410, "ttl_12h_tokens": 0}}, "output_tokens": 85, "output_tokens_details": {"reasoning_tokens": 40}, "total_tokens": 6879}, "model": "gpt-6-luna"}
+{"t": 67.494, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 73.406, "type": "tool_end", "call_id": "call_41152b619a9c498a8aa382bb236e9d88", "name": "compare_markets", "is_error": false, "superseded": false, "result": {"period": "2011-09-01 to 2011-11-30", "excluded": ["United Kingdom"], "currency": "GBP", "markets": [{"country": "EIRE", "net_sales": 94162.82, "gross_sales": 95940.05, "canceled_value": 1777.23, "cancellation_rate_pct": 1.85, "sales_invoices": 110, "customers": 2}, {"country": "Netherlands", "net_sales": 92850.92, "gross_sales": 92850.92, "canceled_value": 0.0, "cancellation_rate_pct": 0.0, "sales_invoices": 36, "customers": 6}, {"country": "France", "net_sales": 73789.68, "gross_sales": 75046.39, "canceled_value": 1256.71, "cancellation_rate_pct": 1.67, "sales_invoices": 142, "customers": 61}, {"country": "Germany", "net_sales": 67449.38, "gross_sales": 69157.75, "canceled_value": 1708.37, "cancellation_rate_pct": 2.47, "sales_invoices": 161, "customers": 69}, {"country": "Australia", "net_sales": 29250.98, "gross_sales": 29499.98, "canceled_value": 249.0, "cancellation_rate_pct": 0.84, "sales_invoices": 18, "customers": 7}, {"country": "Switzerland", "net_sales": 22631.45, "gross_sales": 22692.55, "canceled_value": 61.1, "cancellation_rate_pct": 0.27, "sales_invoices": 17, "customers": 12}, {"country": "Norway", "net_sales": 17523.17, "gross_sales": 17523.17, "canceled_value": 0.0, "cancellation_rate_pct": 0.0, "sales_invoices": 16, "customers": 9}, {"country": "Spain", "net_sales": 16722.36, "gross_sales": 20451.24, "canceled_value": 3728.88, "cancellation_rate_pct": 18.23, "sales_invoices": 29, "customers": 21}, {"country": "Belgium", "net_sales": 14452.61, "gross_sales": 14568.16, "canceled_value": 115.55, "cancellation_rate_pct": 0.79, "sales_invoices": 29, "customers": 16}, {"country": "Sweden", "net_sales": 12481.08, "gross_sales": 12510.6, "canceled_value": 29.52, "cancellation_rate_pct": 0.24, "sales_invoices": 10, "customers": 5}]}, "task_version_now": 2}
+{"t": 73.574, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 73.574, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 73.956, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.575, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.6, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.601, "type": "backend_event", "inner_type": "response.content_part.added", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.893, "type": "backend_event", "inner_type": "response.output_text.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.893, "type": "backend_event", "inner_type": "response.content_part.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 74.895, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 75.057, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 75.058, "type": "backend_usage", "usage": {"input_tokens": 7547, "input_tokens_details": {"cached_tokens": 6791, "cache_write_tokens": 753, "cache_write_tokens_details": {"ttl_30m_tokens": 753, "ttl_12h_tokens": 0}}, "output_tokens": 169, "output_tokens_details": {"reasoning_tokens": 110}, "total_tokens": 7716}, "model": "gpt-6-luna"}
+{"t": 75.058, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEhb6FpNVf2Ot4DjMWrw"}
+{"t": 75.584, "type": "transcript", "source": "model", "text": " Ireland", "start_ms": 75000}
+{"t": 75.622, "type": "usage", "usage": {"seconds": 75.0}}
+{"t": 75.964, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 75400}
+{"t": 76.994, "type": "transcript", "source": "user", "text": " Also", "start_ms": 76400}
+{"t": 77.375, "type": "transcript", "source": "user", "text": " factor", "start_ms": 76800}
+{"t": 77.594, "type": "transcript", "source": "user", "text": " in", "start_ms": 77000}
+{"t": 77.779, "type": "transcript", "source": "model", "text": " Okay.", "start_ms": 77200}
+{"t": 78.469, "type": "transcript", "source": "user", "text": " cancellations", "start_ms": 78000}
+{"t": 79.453, "type": "transcript", "source": "user", "text": ". Skip", "start_ms": 79000}
+{"t": 79.899, "type": "transcript", "source": "user", "text": " any", "start_ms": 79400}
+{"t": 80.049, "type": "transcript", "source": "user", "text": " market", "start_ms": 79600}
+{"t": 80.445, "type": "transcript", "source": "user", "text": " whose", "start_ms": 80000}
+{"t": 81.1, "type": "transcript", "source": "user", "text": " cancellation", "start_ms": 80600}
+{"t": 81.285, "type": "transcript", "source": "user", "text": " rate", "start_ms": 80800}
+{"t": 81.451, "type": "transcript", "source": "user", "text": " is", "start_ms": 81000}
+{"t": 81.941, "type": "transcript", "source": "user", "text": " above", "start_ms": 81400}
+{"t": 82.093, "type": "transcript", "source": "user", "text": " one and", "start_ms": 81600}
+{"t": 82.3, "type": "transcript", "source": "user", "text": " a", "start_ms": 81800}
+{"t": 82.447, "type": "transcript", "source": "user", "text": " half", "start_ms": 82000}
+{"t": 83.067, "type": "transcript", "source": "user", "text": " percent", "start_ms": 82600}
+{"t": 83.552, "type": "delegation", "delegation": {"id": "item_EwEhuccG5PzmUQhnI97MG", "target": "responses", "type": "delegation", "response_id": "resp_00fd013418702a86006b2468ea25b887d1840f17004b09ad13"}, "event_id": "event_EwEhuIvSyH4Rhkm1JIG5T", "offset_ms": 82800}
+{"t": 83.553, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 83.553, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 83.594, "type": "transcript", "source": "model", "text": " Got it", "start_ms": 83000}
+{"t": 83.741, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 83.764, "type": "transcript", "source": "model", "text": ".", "start_ms": 83200}
+{"t": 84.292, "type": "transcript", "source": "user", "text": " Which", "start_ms": 83800}
+{"t": 84.537, "type": "transcript", "source": "user", "text": " one", "start_ms": 84000}
+{"t": 84.766, "type": "transcript", "source": "user", "text": " comes", "start_ms": 84200}
+{"t": 84.937, "type": "transcript", "source": "user", "text": " out", "start_ms": 84400}
+{"t": 85.112, "type": "transcript", "source": "user", "text": " on", "start_ms": 84600}
+{"t": 85.265, "type": "transcript", "source": "user", "text": " top", "start_ms": 84800}
+{"t": 85.657, "type": "transcript", "source": "user", "text": " then", "start_ms": 85200}
+{"t": 85.701, "type": "user_turn", "turn": "u4_cancellations", "sent_start": 75.601, "speech_onset": 75.701, "speech_end": 84.961, "task_version": 3}
+{"t": 86.389, "type": "transcript", "source": "model", "text": " I\u2019ll", "start_ms": 85800}
+{"t": 86.582, "type": "transcript", "source": "model", "text": " apply", "start_ms": 86000}
+{"t": 86.756, "type": "transcript", "source": "model", "text": " that cap", "start_ms": 86200}
+{"t": 86.95, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 86.977, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 87.152, "type": "transcript", "source": "model", "text": " and", "start_ms": 86600}
+{"t": 87.576, "type": "transcript", "source": "model", "text": " check", "start_ms": 87000}
+{"t": 87.756, "type": "transcript", "source": "model", "text": " again.", "start_ms": 87200}
+{"t": 88.104, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.115, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.115, "type": "backend_event", "inner_type": "response.content_part.added", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.344, "type": "backend_event", "inner_type": "response.output_text.done", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.344, "type": "backend_event", "inner_type": "response.content_part.done", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.344, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.5, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.5, "type": "backend_usage", "usage": {"input_tokens": 7836, "input_tokens_details": {"cached_tokens": 7544, "cache_write_tokens": 289, "cache_write_tokens_details": {"ttl_30m_tokens": 289, "ttl_12h_tokens": 0}}, "output_tokens": 763, "output_tokens_details": {"reasoning_tokens": 714}, "total_tokens": 8599}, "model": "gpt-6-luna"}
+{"t": 88.5, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEhuccG5PzmUQhnI97MG"}
+{"t": 88.977, "type": "transcript", "source": "model", "text": " The", "start_ms": 88400}
+{"t": 89.164, "type": "transcript", "source": "model", "text": " Netherlands", "start_ms": 88600}
+{"t": 89.773, "type": "transcript", "source": "model", "text": " comes", "start_ms": 89200}
+{"t": 89.977, "type": "transcript", "source": "model", "text": " out", "start_ms": 89400}
+{"t": 90.174, "type": "transcript", "source": "model", "text": " on top", "start_ms": 89600}
+{"t": 90.582, "type": "transcript", "source": "model", "text": " with", "start_ms": 90000}
+{"t": 90.622, "type": "usage", "usage": {"seconds": 90.0}}
+{"t": 90.97, "type": "transcript", "source": "model", "text": " zero", "start_ms": 90400}
+{"t": 91.171, "type": "transcript", "source": "model", "text": " cancellations.", "start_ms": 90600}
+{"t": 91.602, "type": "user_turn", "turn": "u4b_backchannel", "sent_start": 90.101, "speech_onset": 90.201, "speech_end": 90.921, "task_version": 3}
+{"t": 91.761, "type": "transcript", "source": "user", "text": " Mmhmm", "start_ms": 91200}
+{"t": 92.675, "type": "transcript", "source": "model", "text": " Ireland\u2019s", "start_ms": 92000}
+{"t": 93.175, "type": "transcript", "source": "model", "text": " excluded", "start_ms": 92600}
+{"t": 93.751, "type": "transcript", "source": "model", "text": " because", "start_ms": 93200}
+{"t": 95.012, "type": "transcript", "source": "user", "text": " Sorry", "start_ms": 94400}
+{"t": 95.564, "type": "transcript", "source": "user", "text": ", hold", "start_ms": 95000}
+{"t": 95.981, "type": "transcript", "source": "user", "text": " on", "start_ms": 95400}
+{"t": 95.981, "type": "transcript", "source": "model", "text": " Sure.", "start_ms": 95400}
+{"t": 97.047, "type": "transcript", "source": "user", "text": " What's the", "start_ms": 96600}
+{"t": 97.446, "type": "transcript", "source": "user", "text": " exact", "start_ms": 97000}
+{"t": 98.294, "type": "transcript", "source": "user", "text": " cancellation", "start_ms": 97800}
+{"t": 98.495, "type": "transcript", "source": "user", "text": " rate", "start_ms": 98000}
+{"t": 98.692, "type": "transcript", "source": "user", "text": " for", "start_ms": 98200}
+{"t": 98.852, "type": "transcript", "source": "user", "text": " that", "start_ms": 98400}
+{"t": 99.248, "type": "transcript", "source": "user", "text": " market", "start_ms": 98800}
+{"t": 99.302, "type": "user_turn", "turn": "u5_interrupt", "sent_start": 93.401, "speech_onset": 93.521, "speech_end": 98.561, "task_version": 3}
+{"t": 99.774, "type": "transcript", "source": "model", "text": " Zero", "start_ms": 99200}
+{"t": 99.974, "type": "transcript", "source": "model", "text": " percent.", "start_ms": 99400}
+{"t": 105.623, "type": "usage", "usage": {"seconds": 105.0}}
+{"t": 120.626, "type": "usage", "usage": {"seconds": 120.0}}
+{"t": 135.627, "type": "usage", "usage": {"seconds": 135.0}}
+{"t": 140.662, "type": "transcript", "source": "user", "text": " Great", "start_ms": 140200}
+{"t": 141.585, "type": "transcript", "source": "model", "text": " You\u2019re", "start_ms": 141000}
+{"t": 141.77, "type": "transcript", "source": "user", "text": ". Thanks", "start_ms": 141200}
+{"t": 141.808, "type": "transcript", "source": "model", "text": " welcome.", "start_ms": 141200}
+{"t": 142.663, "type": "transcript", "source": "user", "text": " Please", "start_ms": 142200}
+{"t": 143.103, "type": "transcript", "source": "user", "text": " save a", "start_ms": 142600}
+{"t": 143.247, "type": "transcript", "source": "user", "text": " short", "start_ms": 142800}
+{"t": 144.108, "type": "transcript", "source": "user", "text": " recommendation", "start_ms": 143600}
+{"t": 144.295, "type": "transcript", "source": "user", "text": " with", "start_ms": 143800}
+{"t": 144.462, "type": "transcript", "source": "user", "text": " the", "start_ms": 144000}
+{"t": 144.861, "type": "transcript", "source": "user", "text": " market", "start_ms": 144400}
+{"t": 145.253, "type": "transcript", "source": "user", "text": ", the", "start_ms": 144800}
+{"t": 145.854, "type": "transcript", "source": "user", "text": " period", "start_ms": 145400}
+{"t": 146.513, "type": "transcript", "source": "user", "text": ", its", "start_ms": 146000}
+{"t": 146.659, "type": "transcript", "source": "user", "text": " net", "start_ms": 146200}
+{"t": 147.283, "type": "transcript", "source": "user", "text": " sales", "start_ms": 146800}
+{"t": 147.664, "type": "transcript", "source": "user", "text": ", its", "start_ms": 147200}
+{"t": 148.459, "type": "transcript", "source": "user", "text": " cancellation", "start_ms": 148000}
+{"t": 148.852, "type": "transcript", "source": "user", "text": " rate", "start_ms": 148400}
+{"t": 149.505, "type": "transcript", "source": "user", "text": ", and", "start_ms": 149000}
+{"t": 149.648, "type": "transcript", "source": "user", "text": " one", "start_ms": 149200}
+{"t": 150.301, "type": "user_turn", "turn": "u6_save", "sent_start": 139.401, "speech_onset": 139.501, "speech_end": 149.621, "task_version": 4}
+{"t": 150.485, "type": "transcript", "source": "user", "text": " limitation", "start_ms": 150000}
+{"t": 150.628, "type": "usage", "usage": {"seconds": 150.0}}
+{"t": 150.987, "type": "delegation", "delegation": {"id": "item_EwEizkiM0KZn5tPtngD2S", "target": "responses", "type": "delegation", "response_id": "resp_00fd013418702a86006b24692d8c3487d1a1dcf34817dbff66"}, "event_id": "event_EwEizFpmqvx3KEWFx26jT", "offset_ms": 150200}
+{"t": 150.988, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 150.988, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 151.015, "type": "transcript", "source": "model", "text": " Sure", "start_ms": 150400}
+{"t": 151.187, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 150600}
+{"t": 151.212, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 151.653, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 151.722, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 151.781, "type": "transcript", "source": "model", "text": " I\u2019ll", "start_ms": 151200}
+{"t": 151.999, "type": "transcript", "source": "model", "text": " save", "start_ms": 151400}
+{"t": 152.19, "type": "transcript", "source": "model", "text": " a", "start_ms": 151600}
+{"t": 152.234, "type": "backend_event", "inner_type": "response.function_call_arguments.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.234, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.234, "type": "tool_call", "call_id": "call_78da86fb084c490ca5d02d25eca75e11", "name": "save_recommendation", "arguments": "{\"market\":\"Netherlands\",\"start_date\":\"2011-09-01\",\"end_date\":\"2011-11-30\",\"net_sales\":92850.92,\"cancellation_rate_pct\":0,\"summary\":\"Recommend the Netherlands for the next international campaign. From September 1 to November 30, 2011, it recorded \u00a392,850.92 in net sales and a 0% cancellation rate.\",\"limitations\":\"Historical sales and cancellation data do not establish expected campaign response or return on investment.\"}", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.234, "type": "tool_start", "call_id": "call_78da86fb084c490ca5d02d25eca75e11", "name": "save_recommendation", "arguments": {"market": "Netherlands", "start_date": "2011-09-01", "end_date": "2011-11-30", "net_sales": 92850.92, "cancellation_rate_pct": 0, "summary": "Recommend the Netherlands for the next international campaign. From September 1 to November 30, 2011, it recorded \u00a392,850.92 in net sales and a 0% cancellation rate.", "limitations": "Historical sales and cancellation data do not establish expected campaign response or return on investment."}, "task_version": 4}
+{"t": 152.234, "type": "tool_end", "call_id": "call_78da86fb084c490ca5d02d25eca75e11", "name": "save_recommendation", "is_error": false, "superseded": false, "result": {"status": "saved", "file": "recommendation_1.json"}, "task_version_now": 4}
+{"t": 152.383, "type": "transcript", "source": "model", "text": " short", "start_ms": 151800}
+{"t": 152.41, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.41, "type": "backend_usage", "usage": {"input_tokens": 8845, "input_tokens_details": {"cached_tokens": 7833, "cache_write_tokens": 1009, "cache_write_tokens_details": {"ttl_30m_tokens": 1009, "ttl_12h_tokens": 0}}, "output_tokens": 196, "output_tokens_details": {"reasoning_tokens": 76}, "total_tokens": 9041}, "model": "gpt-6-luna"}
+{"t": 152.41, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.52, "type": "backend_event", "inner_type": "response.created", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.521, "type": "backend_event", "inner_type": "response.in_progress", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.574, "type": "transcript", "source": "model", "text": " recommendation", "start_ms": 152000}
+{"t": 152.706, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.824, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.851, "type": "backend_event", "inner_type": "response.output_item.added", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 152.851, "type": "backend_event", "inner_type": "response.content_part.added", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.157, "type": "backend_event", "inner_type": "response.output_text.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.157, "type": "backend_event", "inner_type": "response.content_part.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.16, "type": "backend_event", "inner_type": "response.output_item.done", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.193, "type": "transcript", "source": "model", "text": " with", "start_ms": 152600}
+{"t": 153.338, "type": "backend_event", "inner_type": "response.completed", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.338, "type": "backend_usage", "usage": {"input_tokens": 9070, "input_tokens_details": {"cached_tokens": 8842, "cache_write_tokens": 225, "cache_write_tokens_details": {"ttl_30m_tokens": 225, "ttl_12h_tokens": 0}}, "output_tokens": 87, "output_tokens_details": {"reasoning_tokens": 27}, "total_tokens": 9157}, "model": "gpt-6-luna"}
+{"t": 153.338, "type": "backend_done", "status": "response.completed", "delegation_id": "item_EwEizkiM0KZn5tPtngD2S"}
+{"t": 153.411, "type": "transcript", "source": "model", "text": " those", "start_ms": 152800}
+{"t": 153.583, "type": "transcript", "source": "model", "text": " details.", "start_ms": 153000}
+{"t": 154.992, "type": "transcript", "source": "model", "text": " Done", "start_ms": 154400}
+{"t": 155.156, "type": "transcript", "source": "model", "text": " \u2014", "start_ms": 154600}
+{"t": 155.578, "type": "transcript", "source": "model", "text": " I saved", "start_ms": 155000}
+{"t": 156.02, "type": "transcript", "source": "model", "text": " it", "start_ms": 155400}
+{"t": 156.179, "type": "transcript", "source": "model", "text": " with", "start_ms": 155600}
+{"t": 156.387, "type": "transcript", "source": "model", "text": " the", "start_ms": 155800}
+{"t": 156.552, "type": "transcript", "source": "model", "text": " Netherlands,", "start_ms": 156000}
+{"t": 157.387, "type": "transcript", "source": "model", "text": " the", "start_ms": 156800}
+{"t": 157.554, "type": "transcript", "source": "model", "text": " period", "start_ms": 157000}
+{"t": 157.971, "type": "transcript", "source": "model", "text": " shown", "start_ms": 157400}
+{"t": 158.179, "type": "transcript", "source": "model", "text": ",", "start_ms": 157600}
+{"t": 158.394, "type": "transcript", "source": "model", "text": " net", "start_ms": 157800}
+{"t": 158.576, "type": "transcript", "source": "model", "text": " sales,", "start_ms": 158000}
+{"t": 159.17, "type": "transcript", "source": "model", "text": " zero", "start_ms": 158600}
+{"t": 159.572, "type": "transcript", "source": "model", "text": " cancellations,", "start_ms": 159000}
+{"t": 160.794, "type": "transcript", "source": "model", "text": " and", "start_ms": 160200}
+{"t": 160.989, "type": "transcript", "source": "model", "text": " a", "start_ms": 160400}
+{"t": 161.173, "type": "transcript", "source": "model", "text": " note", "start_ms": 160600}
+{"t": 161.363, "type": "transcript", "source": "model", "text": " that", "start_ms": 160800}
+{"t": 161.769, "type": "transcript", "source": "model", "text": " sales", "start_ms": 161200}
+{"t": 162.184, "type": "transcript", "source": "model", "text": " history", "start_ms": 161600}
+{"t": 162.359, "type": "transcript", "source": "model", "text": " alone", "start_ms": 161800}
+{"t": 162.784, "type": "transcript", "source": "model", "text": " doesn\u2019t", "start_ms": 162200}
+{"t": 163.256, "type": "transcript", "source": "model", "text": " predict", "start_ms": 162600}
+{"t": 163.413, "type": "transcript", "source": "model", "text": " campaign", "start_ms": 162800}
+{"t": 163.759, "type": "transcript", "source": "model", "text": " response.", "start_ms": 163200}
+{"t": 165.63, "type": "usage", "usage": {"seconds": 165.0}}
+{"t": 168.281, "type": "transcript", "source": "user", "text": " Thanks", "start_ms": 167800}
+{"t": 168.924, "type": "transcript", "source": "user", "text": ". That's", "start_ms": 168400}
+{"t": 169.095, "type": "transcript", "source": "user", "text": " all", "start_ms": 168600}
+{"t": 169.39, "type": "transcript", "source": "user", "text": " for", "start_ms": 168800}
+{"t": 169.502, "type": "user_turn", "turn": "u7_bye", "sent_start": 166.901, "speech_onset": 167.101, "speech_end": 168.841, "task_version": 4}
+{"t": 169.579, "type": "transcript", "source": "model", "text": " No problem", "start_ms": 169000}
+{"t": 169.77, "type": "transcript", "source": "user", "text": " now", "start_ms": 169200}
+{"t": 169.771, "type": "transcript", "source": "model", "text": ".", "start_ms": 169200}
+{"t": 170.578, "type": "transcript", "source": "model", "text": " Take", "start_ms": 170000}
+{"t": 170.765, "type": "transcript", "source": "model", "text": " care.", "start_ms": 170200}
+{"t": 177.551, "type": "script_done", "triggers": {"warmup": "greeting_done", "u2": "tool_running", "u2_overlapped_running_tool": true, "u3": "agent_finished", "u4": "agent_finished", "backchannel": "agent_speaking", "interrupt_overlap": true, "u6": "fallback", "u7": "saved"}}
+{"t": 178.581, "type": "usage", "usage": {"seconds": 177.0}, "final": true, "reason": "close_requested"}
+{"t": 180.582, "type": "run_end", "wall_seconds": 180.58}

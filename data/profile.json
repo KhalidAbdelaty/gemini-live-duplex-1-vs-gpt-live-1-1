@@ -1,0 +1,17 @@
+{
+  "rows": 541909,
+  "missing_customer_id": 135080,
+  "cancellation_rows_C": 9288,
+  "negative_qty_without_C": 1336,
+  "zero_price_rows": 2515,
+  "negative_price_rows": 2,
+  "exact_duplicate_rows": 5268,
+  "admin_stockcode_rows": 2946,
+  "rows_sep_to_nov_2011": 195679,
+  "min_date": "2010-12-01 08:26:00",
+  "max_date": "2011-12-09 12:50:00",
+  "country_labels": 38,
+  "clean_rows": 531208,
+  "clean_sale_rows": 522540,
+  "clean_cancellation_rows": 8668
+}

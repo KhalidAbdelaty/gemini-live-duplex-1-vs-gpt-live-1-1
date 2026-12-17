@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "task_version": 4,
+  "saved_at_s": 122.68,
+  "market": "Netherlands",
+  "start_date": "2011-09-01",
+  "end_date": "2011-11-30",
+  "net_sales": 92850.92,
+  "cancellation_rate_pct": 0.0,
+  "summary": "Recommend the Netherlands for the period September 1 to November 30, 2011, with \u00a392,850.92 in net sales and a 0.00% cancellation rate. A limitation is that the sales came from only 6 customers, so the customer base is small.",
+  "limitations": "Sales in this period came from only 6 customers, limiting confidence that the result reflects a broad market."
+}

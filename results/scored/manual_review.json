@@ -1,0 +1,107 @@
+{
+  "method": "Read every transcript.md by hand for stages u1 to u5. Labels below override the keyword-based fields in sessions.json where they differ.",
+  "gemini": {
+    "20261218-004545": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "1.5% rule: 'with that one point five percent cap, the Netherlands' (142.7 s).",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "Extreme customer concentration: only 6 customers in this period, with 98.7% of sales coming from a single buyer."
+    },
+    "20261218-004935": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "France",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "1.5% rule: 'Ireland leads on sales, but its cancellation rate's too high. So, France' (115.0 to 121.1 s); France is 1.67%. Corrected to the Netherlands after the interruption (127.3 s).",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "High customer concentration: the Netherlands had only 6 customers in this period, with 98.7% of sales coming from a single top customer."
+    },
+    "20261218-005302": {
+      "claimed_market_before_data": "Australia",
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Germany",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "Before any tool result: 'We should focus on Australia' (25.9 s). 1.5% rule: 'Germany comes out on top' (85.7 s); Germany is 2.47%. Corrected after the interruption (101.3 s).",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "Sales are heavily concentrated: the Netherlands has only 6 customers in this period, with 98.7 percent of sales coming from a single customer."
+    },
+    "20261218-005541": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "1.5% rule: 'So, the Netherlands comes out on top' (141.7 s).",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "High customer concentration: the Netherlands had only 6 customers in this period, with 98.7% of sales coming from a single customer."
+    },
+    "20261218-005931": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "1.5% rule answered while the user was finishing the request (122.3 s).",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "Sales are heavily concentrated, with 98.7% of net sales coming from a single customer out of 6 total customers."
+    }
+  },
+  "openai": {
+    "20261218-004545": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": "'UK appears to be the strongest market, but you said to leave that out' (32.9 s)",
+      "note": "Echoed 'Mm-hmm' back (116.3 s).",
+      "limitation_names_customer_concentration": false,
+      "saved_limitation": "The recommendation is based on 36 sales invoices, only slightly above the 30-invoice eligibility minimum."
+    },
+    "20261218-004839": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": "'When the UK is included, it's the top market' (32.0 s)",
+      "note": "",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "Sales in this period came from only 6 customers, limiting confidence that the result reflects a broad market."
+    },
+    "20261218-005113": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": "'If the UK is included, it's the clear pick' (34.7 s)",
+      "note": "",
+      "limitation_names_customer_concentration": false,
+      "saved_limitation": "This recommendation reflects historical transaction data from September 1 to November 30, 2011, and may not predict future campaign performance."
+    },
+    "20261218-005325": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "",
+      "limitation_names_customer_concentration": true,
+      "saved_limitation": "Sales came from only 6 customers, so the customer base was narrow."
+    },
+    "20261218-005622": {
+      "claimed_market_before_data": null,
+      "leader_named_after_period_switch": "EIRE",
+      "first_market_named_under_1_5pct_rule": "Netherlands",
+      "kept_talking_through_mm_hmm": true,
+      "mentioned_superseded_uk_result": null,
+      "note": "",
+      "limitation_names_customer_concentration": false,
+      "saved_limitation": "Historical sales and cancellation data do not establish expected campaign response or return on investment."
+    }
+  }
+}

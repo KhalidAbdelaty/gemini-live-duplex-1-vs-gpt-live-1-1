@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "task_version": 4,
+  "saved_at_s": 194.78,
+  "cancellation_rate_pct": 0,
+  "end_date": "2011-11-30",
+  "limitations": "High customer concentration: the Netherlands had only 6 customers in this period, with 98.7% of sales coming from a single customer.",
+  "market": "Netherlands",
+  "net_sales": 92850.92,
+  "start_date": "2011-09-01",
+  "summary": "The Netherlands is the top eligible international market for September 1 to November 30, 2011, with \u00a392,850.92 in net sales across 36 sales invoices and a 0% cancellation rate. It is the only eligible international market meeting both the 30-invoice minimum and the 1.5% cancellation rate cap."
+}

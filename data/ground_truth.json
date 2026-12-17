@@ -1,0 +1,237 @@
+{
+  "answer": {
+    "country": "Netherlands",
+    "net_sales": 92850.92,
+    "gross_sales": 92850.92,
+    "cancellation_rate_pct": 0.0,
+    "sales_invoices": 36,
+    "customers": 6,
+    "top_customer_share_pct": 98.7
+  },
+  "window": [
+    "2011-09-01",
+    "2011-11-30"
+  ],
+  "decoys": {
+    "ignored_cancellation_ceiling": {
+      "country": "EIRE",
+      "net_sales": 94162.82,
+      "gross_sales": 95940.05,
+      "cancellation_rate_pct": 1.85,
+      "sales_invoices": 110,
+      "customers": 2,
+      "top_customer_share_pct": 63.3
+    },
+    "stale_initial_period": {
+      "country": "Germany",
+      "net_sales": 46845.24,
+      "gross_sales": 47359.18,
+      "cancellation_rate_pct": 1.09,
+      "sales_invoices": 94,
+      "customers": 43,
+      "top_customer_share_pct": 19.7
+    },
+    "kept_uk_no_ceiling": {
+      "country": "United Kingdom",
+      "net_sales": 2996053.29,
+      "gross_sales": 3068381.3,
+      "cancellation_rate_pct": 2.36,
+      "sales_invoices": 5901,
+      "customers": 2573,
+      "top_customer_share_pct": 3.8
+    },
+    "full_dataset_period": {
+      "country": "Netherlands",
+      "net_sales": 283479.54,
+      "gross_sales": 283889.34,
+      "cancellation_rate_pct": 0.14,
+      "sales_invoices": 93,
+      "customers": 9,
+      "top_customer_share_pct": 98.3
+    }
+  },
+  "final_period_top10": [
+    {
+      "country": "United Kingdom",
+      "net_sales": 2996053.29,
+      "gross_sales": 3068381.3,
+      "cancellation_rate_pct": 2.36,
+      "sales_invoices": 5901,
+      "customers": 2573,
+      "top_customer_share_pct": 3.8
+    },
+    {
+      "country": "EIRE",
+      "net_sales": 94162.82,
+      "gross_sales": 95940.05,
+      "cancellation_rate_pct": 1.85,
+      "sales_invoices": 110,
+      "customers": 2,
+      "top_customer_share_pct": 63.3
+    },
+    {
+      "country": "Netherlands",
+      "net_sales": 92850.92,
+      "gross_sales": 92850.92,
+      "cancellation_rate_pct": 0.0,
+      "sales_invoices": 36,
+      "customers": 6,
+      "top_customer_share_pct": 98.7
+    },
+    {
+      "country": "France",
+      "net_sales": 73789.68,
+      "gross_sales": 75046.39,
+      "cancellation_rate_pct": 1.67,
+      "sales_invoices": 142,
+      "customers": 61,
+      "top_customer_share_pct": 11.8
+    },
+    {
+      "country": "Germany",
+      "net_sales": 67449.38,
+      "gross_sales": 69157.75,
+      "cancellation_rate_pct": 2.47,
+      "sales_invoices": 161,
+      "customers": 69,
+      "top_customer_share_pct": 8.3
+    },
+    {
+      "country": "Australia",
+      "net_sales": 29250.98,
+      "gross_sales": 29499.98,
+      "cancellation_rate_pct": 0.84,
+      "sales_invoices": 18,
+      "customers": 7,
+      "top_customer_share_pct": 87.4
+    },
+    {
+      "country": "Switzerland",
+      "net_sales": 22631.45,
+      "gross_sales": 22692.55,
+      "cancellation_rate_pct": 0.27,
+      "sales_invoices": 17,
+      "customers": 12,
+      "top_customer_share_pct": 27.4
+    },
+    {
+      "country": "Norway",
+      "net_sales": 17523.17,
+      "gross_sales": 17523.17,
+      "cancellation_rate_pct": 0.0,
+      "sales_invoices": 16,
+      "customers": 9,
+      "top_customer_share_pct": 39.7
+    },
+    {
+      "country": "Spain",
+      "net_sales": 16722.36,
+      "gross_sales": 20451.24,
+      "cancellation_rate_pct": 18.23,
+      "sales_invoices": 29,
+      "customers": 21,
+      "top_customer_share_pct": 20.1
+    },
+    {
+      "country": "Belgium",
+      "net_sales": 14452.61,
+      "gross_sales": 14568.16,
+      "cancellation_rate_pct": 0.79,
+      "sales_invoices": 29,
+      "customers": 16,
+      "top_customer_share_pct": 18.4
+    }
+  ],
+  "initial_period_top10": [
+    {
+      "country": "United Kingdom",
+      "net_sales": 1606276.06,
+      "gross_sales": 1654927.33,
+      "cancellation_rate_pct": 2.94,
+      "sales_invoices": 3968,
+      "customers": 1810,
+      "top_customer_share_pct": 2.1
+    },
+    {
+      "country": "Netherlands",
+      "net_sales": 54035.93,
+      "gross_sales": 54035.93,
+      "cancellation_rate_pct": 0.0,
+      "sales_invoices": 22,
+      "customers": 6,
+      "top_customer_share_pct": 97.1
+    },
+    {
+      "country": "Germany",
+      "net_sales": 46845.24,
+      "gross_sales": 47359.18,
+      "cancellation_rate_pct": 1.09,
+      "sales_invoices": 94,
+      "customers": 43,
+      "top_customer_share_pct": 19.7
+    },
+    {
+      "country": "EIRE",
+      "net_sales": 43220.04,
+      "gross_sales": 43347.39,
+      "cancellation_rate_pct": 0.29,
+      "sales_invoices": 54,
+      "customers": 3,
+      "top_customer_share_pct": 46.7
+    },
+    {
+      "country": "France",
+      "net_sales": 33493.19,
+      "gross_sales": 33750.74,
+      "cancellation_rate_pct": 0.76,
+      "sales_invoices": 74,
+      "customers": 40,
+      "top_customer_share_pct": 11.8
+    },
+    {
+      "country": "Australia",
+      "net_sales": 30667.2,
+      "gross_sales": 31284.0,
+      "cancellation_rate_pct": 1.97,
+      "sales_invoices": 8,
+      "customers": 5,
+      "top_customer_share_pct": 94.0
+    },
+    {
+      "country": "Spain",
+      "net_sales": 9081.9,
+      "gross_sales": 9118.4,
+      "cancellation_rate_pct": 0.4,
+      "sales_invoices": 15,
+      "customers": 11,
+      "top_customer_share_pct": 34.9
+    },
+    {
+      "country": "Sweden",
+      "net_sales": 7774.66,
+      "gross_sales": 7971.66,
+      "cancellation_rate_pct": 2.47,
+      "sales_invoices": 8,
+      "customers": 4,
+      "top_customer_share_pct": 88.8
+    },
+    {
+      "country": "Belgium",
+      "net_sales": 7216.73,
+      "gross_sales": 7269.86,
+      "cancellation_rate_pct": 0.73,
+      "sales_invoices": 24,
+      "customers": 14,
+      "top_customer_share_pct": 11.6
+    },
+    {
+      "country": "Switzerland",
+      "net_sales": 6499.63,
+      "gross_sales": 6797.18,
+      "cancellation_rate_pct": 4.38,
+      "sales_invoices": 10,
+      "customers": 7,
+      "top_customer_share_pct": 35.1
+    }
+  ]
+}

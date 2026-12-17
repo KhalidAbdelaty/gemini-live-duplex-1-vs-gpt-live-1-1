@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/retail.duckdb
+runs/interactive/
+runs/pilot*/
+results/pilot*/
+**/session_audio.wav
+**/events.live.jsonl
+eval/audio_src/

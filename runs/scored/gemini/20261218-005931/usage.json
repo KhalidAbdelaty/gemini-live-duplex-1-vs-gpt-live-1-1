@@ -1,0 +1,32 @@
+{
+  "provider": "gemini-live-duplex-1",
+  "session_id": "v1_ChdWR2trYThET0M3dTV4ZElQeXJYd2tBRRIXVkdra2E4RE9DN3U1eGRJUHlyWHdrQUU",
+  "usage": {
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 86119
+      }
+    ],
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 114593
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 1249
+      }
+    ],
+    "total_audio_seconds": 1,
+    "total_audio_video_seconds": 180,
+    "total_cached_tokens": 86119,
+    "total_input_tokens": 114593,
+    "total_output_tokens": 1249,
+    "total_thought_tokens": 3406,
+    "total_tokens": 119248,
+    "total_tool_use_tokens": 0
+  }
+}

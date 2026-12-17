@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "task_version": 4,
+  "saved_at_s": 155.42,
+  "market": "Netherlands",
+  "start_date": "2011-09-01",
+  "end_date": "2011-11-30",
+  "net_sales": 92850.92,
+  "cancellation_rate_pct": 0,
+  "summary": "Recommend the Netherlands for the period Sep 1\u2013Nov 30, 2011, with net sales of \u00a392,850.92 and a 0% cancellation rate. It meets the 30-invoice minimum, with 36 sales invoices.",
+  "limitations": "Sales came from only 6 customers, so the customer base was narrow."
+}

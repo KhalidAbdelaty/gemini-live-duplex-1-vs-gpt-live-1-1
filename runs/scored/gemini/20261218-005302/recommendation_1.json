@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "task_version": 4,
+  "saved_at_s": 139.85,
+  "cancellation_rate_pct": 0,
+  "end_date": "2011-11-30",
+  "limitations": "Sales are heavily concentrated: the Netherlands has only 6 customers in this period, with 98.7 percent of sales coming from a single customer.",
+  "market": "Netherlands",
+  "net_sales": 92850.92,
+  "start_date": "2011-09-01",
+  "summary": "For September 1 to November 30, 2011, the Netherlands is the top eligible international market under the 1.5 percent cancellation cap, generating 92,850.92 pounds in net sales across 36 sales invoices with a 0 percent cancellation rate. Ireland, France, and Germany are excluded because their cancellation rates exceed 1.5 percent."
+}

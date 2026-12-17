@@ -1,0 +1,446 @@
+[
+  {
+    "call_id": "call_2d05dc1693574713b86e1edb986d9201",
+    "name": "compare_markets",
+    "arguments": {
+      "start_date": "2011-03-01",
+      "end_date": "2011-05-31",
+      "exclude_countries": []
+    },
+    "task_version_at_start": 0,
+    "started_at": 19.04257995199987,
+    "finished_at": 25.076448460999927,
+    "result": {
+      "period": "2011-03-01 to 2011-05-31",
+      "excluded": [],
+      "currency": "GBP",
+      "markets": [
+        {
+          "country": "United Kingdom",
+          "net_sales": 1606276.06,
+          "gross_sales": 1654927.33,
+          "canceled_value": 48651.27,
+          "cancellation_rate_pct": 2.94,
+          "sales_invoices": 3968,
+          "customers": 1810
+        },
+        {
+          "country": "Netherlands",
+          "net_sales": 54035.93,
+          "gross_sales": 54035.93,
+          "canceled_value": 0.0,
+          "cancellation_rate_pct": 0.0,
+          "sales_invoices": 22,
+          "customers": 6
+        },
+        {
+          "country": "Germany",
+          "net_sales": 46845.24,
+          "gross_sales": 47359.18,
+          "canceled_value": 513.94,
+          "cancellation_rate_pct": 1.09,
+          "sales_invoices": 94,
+          "customers": 43
+        },
+        {
+          "country": "EIRE",
+          "net_sales": 43220.04,
+          "gross_sales": 43347.39,
+          "canceled_value": 127.35,
+          "cancellation_rate_pct": 0.29,
+          "sales_invoices": 54,
+          "customers": 3
+        },
+        {
+          "country": "France",
+          "net_sales": 33493.19,
+          "gross_sales": 33750.74,
+          "canceled_value": 257.55,
+          "cancellation_rate_pct": 0.76,
+          "sales_invoices": 74,
+          "customers": 40
+        },
+        {
+          "country": "Australia",
+          "net_sales": 30667.2,
+          "gross_sales": 31284.0,
+          "canceled_value": 616.8,
+          "cancellation_rate_pct": 1.97,
+          "sales_invoices": 8,
+          "customers": 5
+        },
+        {
+          "country": "Spain",
+          "net_sales": 9081.9,
+          "gross_sales": 9118.4,
+          "canceled_value": 36.5,
+          "cancellation_rate_pct": 0.4,
+          "sales_invoices": 15,
+          "customers": 11
+        },
+        {
+          "country": "Sweden",
+          "net_sales": 7774.66,
+          "gross_sales": 7971.66,
+          "canceled_value": 197.0,
+          "cancellation_rate_pct": 2.47,
+          "sales_invoices": 8,
+          "customers": 4
+        },
+        {
+          "country": "Belgium",
+          "net_sales": 7216.73,
+          "gross_sales": 7269.86,
+          "canceled_value": 53.13,
+          "cancellation_rate_pct": 0.73,
+          "sales_invoices": 24,
+          "customers": 14
+        },
+        {
+          "country": "Switzerland",
+          "net_sales": 6499.63,
+          "gross_sales": 6797.18,
+          "canceled_value": 297.55,
+          "cancellation_rate_pct": 4.38,
+          "sales_invoices": 10,
+          "customers": 7
+        }
+      ]
+    },
+    "is_error": false,
+    "superseded": true
+  },
+  {
+    "call_id": "call_ebc07237f8a2419ea30aca05eb35a3d2",
+    "name": "get_market_detail",
+    "arguments": {
+      "country": "United Kingdom",
+      "start_date": "2011-03-01",
+      "end_date": "2011-05-31"
+    },
+    "task_version_at_start": 1,
+    "started_at": 26.921382882000216,
+    "finished_at": 28.946411234000152,
+    "result": {
+      "period": "2011-03-01 to 2011-05-31",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "gross_sales": 1654927.33,
+      "canceled_value": 48651.27,
+      "net_sales": 1606276.06,
+      "cancellation_rate_pct": 2.94,
+      "sales_invoices": 3968,
+      "canceled_invoices": 696,
+      "customers": 1810,
+      "top_customer_share_pct": 2.1
+    },
+    "is_error": false,
+    "superseded": false
+  },
+  {
+    "call_id": "call_4ef046082af640e9963eed497009b473",
+    "name": "compare_markets",
+    "arguments": {
+      "start_date": "2011-03-01",
+      "end_date": "2011-05-31",
+      "exclude_countries": [
+        "United Kingdom"
+      ]
+    },
+    "task_version_at_start": 1,
+    "started_at": 32.69482024800027,
+    "finished_at": 38.726953827000216,
+    "result": {
+      "period": "2011-03-01 to 2011-05-31",
+      "excluded": [
+        "United Kingdom"
+      ],
+      "currency": "GBP",
+      "markets": [
+        {
+          "country": "Netherlands",
+          "net_sales": 54035.93,
+          "gross_sales": 54035.93,
+          "canceled_value": 0.0,
+          "cancellation_rate_pct": 0.0,
+          "sales_invoices": 22,
+          "customers": 6
+        },
+        {
+          "country": "Germany",
+          "net_sales": 46845.24,
+          "gross_sales": 47359.18,
+          "canceled_value": 513.94,
+          "cancellation_rate_pct": 1.09,
+          "sales_invoices": 94,
+          "customers": 43
+        },
+        {
+          "country": "EIRE",
+          "net_sales": 43220.04,
+          "gross_sales": 43347.39,
+          "canceled_value": 127.35,
+          "cancellation_rate_pct": 0.29,
+          "sales_invoices": 54,
+          "customers": 3
+        },
+        {
+          "country": "France",
+          "net_sales": 33493.19,
+          "gross_sales": 33750.74,
+          "canceled_value": 257.55,
+          "cancellation_rate_pct": 0.76,
+          "sales_invoices": 74,
+          "customers": 40
+        },
+        {
+          "country": "Australia",
+          "net_sales": 30667.2,
+          "gross_sales": 31284.0,
+          "canceled_value": 616.8,
+          "cancellation_rate_pct": 1.97,
+          "sales_invoices": 8,
+          "customers": 5
+        },
+        {
+          "country": "Spain",
+          "net_sales": 9081.9,
+          "gross_sales": 9118.4,
+          "canceled_value": 36.5,
+          "cancellation_rate_pct": 0.4,
+          "sales_invoices": 15,
+          "customers": 11
+        },
+        {
+          "country": "Sweden",
+          "net_sales": 7774.66,
+          "gross_sales": 7971.66,
+          "canceled_value": 197.0,
+          "cancellation_rate_pct": 2.47,
+          "sales_invoices": 8,
+          "customers": 4
+        },
+        {
+          "country": "Belgium",
+          "net_sales": 7216.73,
+          "gross_sales": 7269.86,
+          "canceled_value": 53.13,
+          "cancellation_rate_pct": 0.73,
+          "sales_invoices": 24,
+          "customers": 14
+        },
+        {
+          "country": "Switzerland",
+          "net_sales": 6499.63,
+          "gross_sales": 6797.18,
+          "canceled_value": 297.55,
+          "cancellation_rate_pct": 4.38,
+          "sales_invoices": 10,
+          "customers": 7
+        },
+        {
+          "country": "Japan",
+          "net_sales": 6228.79,
+          "gross_sales": 7948.85,
+          "canceled_value": 1720.06,
+          "cancellation_rate_pct": 21.64,
+          "sales_invoices": 6,
+          "customers": 4
+        }
+      ]
+    },
+    "is_error": false,
+    "superseded": false
+  },
+  {
+    "call_id": "call_dbe3c12180194049b9accabb028a048a",
+    "name": "get_market_detail",
+    "arguments": {
+      "country": "Germany",
+      "start_date": "2011-03-01",
+      "end_date": "2011-05-31"
+    },
+    "task_version_at_start": 1,
+    "started_at": 39.484899235000285,
+    "finished_at": 41.50824551799997,
+    "result": {
+      "period": "2011-03-01 to 2011-05-31",
+      "currency": "GBP",
+      "country": "Germany",
+      "gross_sales": 47359.18,
+      "canceled_value": 513.94,
+      "net_sales": 46845.24,
+      "cancellation_rate_pct": 1.09,
+      "sales_invoices": 94,
+      "canceled_invoices": 26,
+      "customers": 43,
+      "top_customer_share_pct": 19.7
+    },
+    "is_error": false,
+    "superseded": false
+  },
+  {
+    "call_id": "call_834606bec3ef47c5baa4d17cfdbe11b1",
+    "name": "compare_markets",
+    "arguments": {
+      "start_date": "2011-09-01",
+      "end_date": "2011-11-30",
+      "exclude_countries": [
+        "United Kingdom"
+      ]
+    },
+    "task_version_at_start": 2,
+    "started_at": 70.38549150500012,
+    "finished_at": 76.42701445000012,
+    "result": {
+      "period": "2011-09-01 to 2011-11-30",
+      "excluded": [
+        "United Kingdom"
+      ],
+      "currency": "GBP",
+      "markets": [
+        {
+          "country": "EIRE",
+          "net_sales": 94162.82,
+          "gross_sales": 95940.05,
+          "canceled_value": 1777.23,
+          "cancellation_rate_pct": 1.85,
+          "sales_invoices": 110,
+          "customers": 2
+        },
+        {
+          "country": "Netherlands",
+          "net_sales": 92850.92,
+          "gross_sales": 92850.92,
+          "canceled_value": 0.0,
+          "cancellation_rate_pct": 0.0,
+          "sales_invoices": 36,
+          "customers": 6
+        },
+        {
+          "country": "France",
+          "net_sales": 73789.68,
+          "gross_sales": 75046.39,
+          "canceled_value": 1256.71,
+          "cancellation_rate_pct": 1.67,
+          "sales_invoices": 142,
+          "customers": 61
+        },
+        {
+          "country": "Germany",
+          "net_sales": 67449.38,
+          "gross_sales": 69157.75,
+          "canceled_value": 1708.37,
+          "cancellation_rate_pct": 2.47,
+          "sales_invoices": 161,
+          "customers": 69
+        },
+        {
+          "country": "Australia",
+          "net_sales": 29250.98,
+          "gross_sales": 29499.98,
+          "canceled_value": 249.0,
+          "cancellation_rate_pct": 0.84,
+          "sales_invoices": 18,
+          "customers": 7
+        },
+        {
+          "country": "Switzerland",
+          "net_sales": 22631.45,
+          "gross_sales": 22692.55,
+          "canceled_value": 61.1,
+          "cancellation_rate_pct": 0.27,
+          "sales_invoices": 17,
+          "customers": 12
+        },
+        {
+          "country": "Norway",
+          "net_sales": 17523.17,
+          "gross_sales": 17523.17,
+          "canceled_value": 0.0,
+          "cancellation_rate_pct": 0.0,
+          "sales_invoices": 16,
+          "customers": 9
+        },
+        {
+          "country": "Spain",
+          "net_sales": 16722.36,
+          "gross_sales": 20451.24,
+          "canceled_value": 3728.88,
+          "cancellation_rate_pct": 18.23,
+          "sales_invoices": 29,
+          "customers": 21
+        },
+        {
+          "country": "Belgium",
+          "net_sales": 14452.61,
+          "gross_sales": 14568.16,
+          "canceled_value": 115.55,
+          "cancellation_rate_pct": 0.79,
+          "sales_invoices": 29,
+          "customers": 16
+        },
+        {
+          "country": "Sweden",
+          "net_sales": 12481.08,
+          "gross_sales": 12510.6,
+          "canceled_value": 29.52,
+          "cancellation_rate_pct": 0.24,
+          "sales_invoices": 10,
+          "customers": 5
+        }
+      ]
+    },
+    "is_error": false,
+    "superseded": false
+  },
+  {
+    "call_id": "call_3e5319e2837548a8be10731a2c8fbd29",
+    "name": "get_market_detail",
+    "arguments": {
+      "country": "EIRE",
+      "start_date": "2011-09-01",
+      "end_date": "2011-11-30"
+    },
+    "task_version_at_start": 2,
+    "started_at": 77.36492159499994,
+    "finished_at": 79.3972184700001,
+    "result": {
+      "period": "2011-09-01 to 2011-11-30",
+      "currency": "GBP",
+      "country": "EIRE",
+      "gross_sales": 95940.05,
+      "canceled_value": 1777.23,
+      "net_sales": 94162.82,
+      "cancellation_rate_pct": 1.85,
+      "sales_invoices": 110,
+      "canceled_invoices": 30,
+      "customers": 2,
+      "top_customer_share_pct": 63.3
+    },
+    "is_error": false,
+    "superseded": false
+  },
+  {
+    "call_id": "call_d3c1d512ca7b4494abb533300a1ac059",
+    "name": "save_recommendation",
+    "arguments": {
+      "market": "Netherlands",
+      "start_date": "2011-09-01",
+      "end_date": "2011-11-30",
+      "net_sales": 92850.92,
+      "cancellation_rate_pct": 0,
+      "summary": "Recommend the Netherlands for the September 1\u2013November 30, 2011 campaign: it led eligible international markets after excluding the UK and markets above the 1.5% cancellation cap. Net sales were \u00a392,850.92, with a 0% cancellation rate.",
+      "limitations": "The recommendation is based on 36 sales invoices, only slightly above the 30-invoice eligibility minimum."
+    },
+    "task_version_at_start": 4,
+    "started_at": 142.53467784500026,
+    "finished_at": 142.53490544900023,
+    "result": {
+      "status": "saved",
+      "file": "recommendation_1.json"
+    },
+    "is_error": false,
+    "superseded": false
+  }
+]

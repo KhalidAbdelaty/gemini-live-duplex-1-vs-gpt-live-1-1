@@ -1,0 +1,162 @@
+{
+  "gemini": {
+    "n": 5,
+    "success": 5,
+    "final_artifact_correct": 5,
+    "total_usd": 2.0973,
+    "mean_usd": 0.4195,
+    "median_usd": 0.4163,
+    "usd_per_success": 0.4195,
+    "latency": {
+      "u1_ask_ack_s": {
+        "median": 2.76,
+        "min": 2.49,
+        "max": 4.18,
+        "n": 5
+      },
+      "u1_ask_answer_s": {
+        "median": 27.3,
+        "min": 2.49,
+        "max": 32.85,
+        "n": 5
+      },
+      "u3_period_answer_s": {
+        "median": 15.16,
+        "min": 8.1,
+        "max": 20.1,
+        "n": 5
+      },
+      "u4_cancellations_ack_s": {
+        "median": 0.26,
+        "min": 0.08,
+        "max": 2.61,
+        "n": 5
+      },
+      "u4_cancellations_answer_s": {
+        "median": 4.76,
+        "min": 2.6,
+        "max": 11.38,
+        "n": 5
+      },
+      "interrupt_audible_stop_s": {
+        "median": 1.1,
+        "min": 0.74,
+        "max": 2.54,
+        "n": 4
+      },
+      "interrupt_stream_stop_s": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.93,
+        "n": 4
+      },
+      "db_to_spoken_s": {
+        "median": 28.51,
+        "min": 16.24,
+        "max": 33.53,
+        "n": 5
+      },
+      "task_duration_s": {
+        "median": 151.43,
+        "min": 114.95,
+        "max": 169.97,
+        "n": 5
+      },
+      "session_wall_s": {
+        "median": 202.43,
+        "min": 153.39,
+        "max": 225.53,
+        "n": 5
+      }
+    },
+    "cost_lines": {
+      "usd_audio": 0.0105,
+      "usd_audio_video": 1.694,
+      "usd_thinking_input": 0.1874,
+      "usd_thinking_cached": 0.0279,
+      "usd_thinking_output": 0.1775,
+      "usd_standby": 0.0,
+      "usd_backend": 0.0
+    }
+  },
+  "openai": {
+    "n": 5,
+    "success": 5,
+    "final_artifact_correct": 5,
+    "total_usd": 0.6625,
+    "mean_usd": 0.1325,
+    "median_usd": 0.1405,
+    "usd_per_success": 0.1325,
+    "latency": {
+      "u1_ask_ack_s": {
+        "median": 1.97,
+        "min": 1.02,
+        "max": 11.83,
+        "n": 5
+      },
+      "u1_ask_answer_s": {
+        "median": 22.64,
+        "min": 18.19,
+        "max": 23.74,
+        "n": 5
+      },
+      "u3_period_answer_s": {
+        "median": 15.52,
+        "min": 11.83,
+        "max": 15.99,
+        "n": 5
+      },
+      "u4_cancellations_ack_s": {
+        "median": 1.65,
+        "min": 0.59,
+        "max": 2.46,
+        "n": 5
+      },
+      "u4_cancellations_answer_s": {
+        "median": 5.17,
+        "min": 3.32,
+        "max": 5.67,
+        "n": 5
+      },
+      "interrupt_audible_stop_s": {
+        "median": 1.15,
+        "min": 0.53,
+        "max": 2.34,
+        "n": 5
+      },
+      "interrupt_stream_stop_s": {
+        "median": 0.98,
+        "min": 0.44,
+        "max": 2.2,
+        "n": 5
+      },
+      "db_to_spoken_s": {
+        "median": 24.08,
+        "min": 19.26,
+        "max": 25.7,
+        "n": 5
+      },
+      "task_duration_s": {
+        "median": 121.53,
+        "min": 90.09,
+        "max": 134.42,
+        "n": 5
+      },
+      "session_wall_s": {
+        "median": 169.1,
+        "min": 126.84,
+        "max": 180.58,
+        "n": 5
+      }
+    },
+    "cost_lines": {
+      "usd_audio": 0.6492,
+      "usd_audio_video": 0.0,
+      "usd_standby": 0.0,
+      "usd_backend": 0.0134,
+      "usd_thinking_input": 0.0,
+      "usd_thinking_cached": 0.0,
+      "usd_thinking_output": 0.0
+    }
+  }
+}

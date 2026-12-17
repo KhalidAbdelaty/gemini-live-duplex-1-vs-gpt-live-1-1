@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Data Analyst</title>
+<style>
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("/fonts/barlow-condensed-600.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("/fonts/barlow-condensed-700.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 400; src: url("/fonts/barlow-400.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 600; src: url("/fonts/barlow-600.woff2") format("woff2"); }
+  :root { --harbour:#0f2233; --panel:#16304a; --line:#2a4b66; --chalk:#eef2f5; --fog:#9fb3c6;
+          --rust:#c8553d; --cobalt:#3a73c4; --signal:#e8b33a; --sea:#2f9483; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--harbour); color:var(--chalk); font:400 16px/1.45 "Barlow", system-ui, sans-serif; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 24px 16px 40px; display: grid; gap: 18px;
+          grid-template-columns: 300px 1fr 330px; }
+  @media (max-width: 1000px) { .wrap { grid-template-columns: 1fr; } }
+  h1 { grid-column: 1 / -1; margin: 0; font: 700 38px/1.05 "Barlow Condensed", sans-serif; }
+  h1 small { display:block; font: 400 17px/1.4 "Barlow", sans-serif; color: var(--fog); margin-top: 6px; }
+  h2 { font: 700 22px/1.1 "Barlow Condensed", sans-serif; margin: 0 0 10px; }
+  section { background: var(--panel); border-radius: 12px; padding: 16px; min-width: 0; }
+  .switch { display:grid; grid-template-columns:1fr 1fr; background: var(--harbour); border-radius: 10px; padding: 4px; gap: 4px; }
+  .switch input { position:absolute; opacity:0; }
+  .switch label { text-align:center; padding: 10px 6px; border-radius: 7px; cursor:pointer; font-weight:600; color: var(--fog); }
+  .switch input:checked + label { background: var(--chalk); color: var(--harbour); }
+  .switch input:focus-visible + label { outline: 3px solid var(--signal); }
+  .hint { color: var(--fog); font-size: 14px; margin: 8px 0 14px; }
+  button { width: 100%; font: 700 20px/1 "Barlow Condensed", sans-serif; border: 0; border-radius: 9px;
+           padding: 13px; cursor: pointer; margin-top: 8px; }
+  button:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+  #start { background: var(--sea); color: white; }
+  #stop { background: var(--rust); color: white; }
+  button:disabled { opacity: .45; cursor: default; }
+  a { color: var(--signal); }
+  .meter { height: 10px; background: var(--harbour); border-radius: 5px; overflow: hidden; margin-top: 14px; }
+  .meter div { height: 100%; width: 0; background: var(--signal); transition: width .08s linear; }
+  dl { display:grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 14px 0 0; font-size: 15px; }
+  dt { color: var(--fog); } dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+  .captions { min-height: 150px; display: grid; gap: 8px; align-content: start; }
+  .cap { padding: 8px 12px; border-radius: 8px; background: var(--harbour); }
+  .cap b { font-family: "Barlow Condensed", sans-serif; font-weight: 600; margin-right: 6px; }
+  .cap.user b { color: var(--signal); } .cap.model b { color: #7fb0f0; }
+  .log { margin-top: 14px; max-height: 330px; overflow: auto; font-size: 14px; display: grid; gap: 6px; }
+  .ev { border-left: 4px solid var(--cobalt); padding: 4px 10px; background: rgba(0,0,0,.15); border-radius: 0 6px 6px 0; }
+  .ev.stale { border-color: var(--signal); } .ev.err { border-color: var(--rust); } .ev.save { border-color: var(--sea); }
+  .report { white-space: pre-wrap; font-size: 15px; }
+  .report .market { font: 700 34px/1 "Barlow Condensed", sans-serif; margin: 4px 0 10px; }
+  .empty { color: var(--fog); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Live Data Analyst
+    <small>Talk through the retail dashboard with Gemini Live Duplex 1 or GPT-Live-1.1. Both use the same data tools.</small></h1>
+
+  <section aria-label="Session controls">
+    <h2>Session</h2>
+    <div class="switch" role="radiogroup" aria-label="Voice model">
+      <input type="radio" name="p" id="p-g" value="gemini" checked><label for="p-g">Duplex 1</label>
+      <input type="radio" name="p" id="p-o" value="openai"><label for="p-o">GPT-Live-1.1</label>
+    </div>
+    <p class="hint">Open the <a href="/dashboard.html" target="_blank" rel="noopener">dashboard</a> in its own tab, then share only that tab. Use headphones if your browser's echo cancellation is weak.</p>
+    <button id="start">Start and share screen</button>
+    <button id="stop" disabled>End session</button>
+    <div class="meter" aria-label="Microphone level"><div id="lvl"></div></div>
+    <dl>
+      <dt>Status</dt><dd id="status">Idle</dd>
+      <dt>Screen frames sent</dt><dd id="frames">0</dd>
+      <dt>Billed seconds</dt><dd id="secs">0</dd>
+      <dt>Request version</dt><dd id="ver">0</dd>
+    </dl>
+  </section>
+
+  <section aria-label="Conversation">
+    <h2>Conversation</h2>
+    <div class="captions" id="captions"><div class="empty">Captions appear here once the session starts.</div></div>
+    <h2 style="margin-top:18px">Tool activity</h2>
+    <div class="log" id="log"></div>
+  </section>
+
+  <section aria-label="Saved recommendation">
+    <h2>Saved recommendation</h2>
+    <div id="report" class="report empty">Ask the agent to save a recommendation. It shows up here only after the save tool runs.</div>
+  </section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

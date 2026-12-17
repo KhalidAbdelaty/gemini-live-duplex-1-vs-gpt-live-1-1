@@ -1,0 +1,112 @@
+{
+  "frozen_at": "2026-12-18T00:52:00+02:00",
+  "note": "Pre-registered after unscored integration pilots (runs/pilot*, excluded). One scored attempt was stopped at minute 2 because a turn trigger fired on filler speech; the trigger was fixed for both providers and all 10 scored sessions below use this frozen config.",
+  "dataset": {
+    "name": "UCI Online Retail",
+    "doi": "https://doi.org/10.24432/C5BW33",
+    "license": "CC BY 4.0",
+    "download_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip"
+  },
+  "cleaning_rules": {
+    "drop_exact_duplicates": true,
+    "admin_stockcodes": [
+      "POST",
+      "DOT",
+      "M",
+      "m",
+      "C2",
+      "D",
+      "S",
+      "B",
+      "BANK CHARGES",
+      "AMAZONFEE",
+      "CRUK",
+      "gift_0001_10",
+      "gift_0001_20",
+      "gift_0001_30",
+      "gift_0001_40",
+      "gift_0001_50"
+    ],
+    "drop_invoice_prefix_A": true,
+    "drop_non_positive_unit_price": true,
+    "sale_line": "InvoiceNo does not start with C and Quantity > 0",
+    "cancellation_line": "InvoiceNo starts with C",
+    "stock_adjustment_line": "Quantity < 0 without a C prefix; dropped (not a sale, not a cancellation)",
+    "missing_customer_id": "kept as transactions; excluded only from customer counts",
+    "non_country_labels": [
+      "Unspecified",
+      "European Community"
+    ],
+    "country_aliases": {
+      "EIRE": "Ireland (labeled EIRE in the data)"
+    }
+  },
+  "metrics": {
+    "gross_sales": "sum(Quantity * UnitPrice) over sale lines dated in the window",
+    "canceled_value": "sum(|Quantity| * UnitPrice) over cancellation lines dated in the window",
+    "net_sales": "gross_sales - canceled_value",
+    "cancellation_rate_pct": "100 * canceled_value / gross_sales (value-based, not invoice counts)",
+    "sales_invoices": "count of distinct sale invoices in the window"
+  },
+  "recommendation_rule": {
+    "window": [
+      "2011-09-01",
+      "2011-11-30"
+    ],
+    "exclude": [
+      "United Kingdom"
+    ],
+    "min_sales_invoices": 30,
+    "max_cancellation_rate_pct": 1.5,
+    "select": "eligible market with the highest net_sales",
+    "design_note": "Thresholds chosen after profiling the data so each spoken instruction changes the correct answer; frozen before any model session."
+  },
+  "dashboard": {
+    "initial_period": [
+      "2011-03-01",
+      "2011-05-31"
+    ],
+    "final_period": [
+      "2011-09-01",
+      "2011-11-30"
+    ],
+    "markets_shown": 8,
+    "capture": {
+      "width": 1280,
+      "height": 720,
+      "jpeg_quality": 80
+    }
+  },
+  "tools": {
+    "latency_seconds": {
+      "compare_markets": 6,
+      "get_market_detail": 2,
+      "save_recommendation": 0
+    },
+    "max_rows": 10
+  },
+  "scoring_tolerance": {
+    "net_sales_relative": 0.01,
+    "cancellation_rate_pp": 0.2
+  },
+  "providers": {
+    "gemini": {
+      "model": "gemini-live-duplex-1",
+      "api": "Live Interactions v1beta",
+      "transport": "websocket",
+      "thinking_level": "medium",
+      "video": "1 FPS JPEG 1280x720 q80 every second",
+      "store": false
+    },
+    "openai": {
+      "model": "gpt-live-1.1",
+      "api": "v1/live/sessions",
+      "transport": "websocket",
+      "delegation": "responses",
+      "backend_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "image_detail": "high",
+      "screenshot_policy": "queue on session start and whenever the captured frame changes (hash), no text description of the screen"
+    }
+  }
+}

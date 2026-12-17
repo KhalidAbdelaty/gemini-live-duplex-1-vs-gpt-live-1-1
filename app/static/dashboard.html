@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export markets dashboard</title>
+<style>
+  /* Fonts: Barlow and Barlow Condensed (SIL Open Font License), vendored in ./fonts */
+  @font-face { font-family: "Barlow Condensed"; font-weight: 500; src: url("fonts/barlow-condensed-500.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url("fonts/barlow-condensed-600.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("fonts/barlow-condensed-700.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 400; src: url("fonts/barlow-400.woff2") format("woff2"); }
+  @font-face { font-family: "Barlow"; font-weight: 500; src: url("fonts/barlow-500.woff2") format("woff2"); }
+
+  :root {
+    --harbour: #0f2233;   /* page */
+    --deep: #0a1926;      /* water below the quay */
+    --quay: #1c3a52;      /* track behind each container */
+    --chalk: #eef2f5;     /* primary text */
+    --fog: #9fb3c6;       /* secondary text */
+    --rust: #c8553d;
+    --cobalt: #3a73c4;
+    --signal: #e8b33a;
+    --sea: #2f9483;
+    --steel: #61768c;     /* the home market */
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: linear-gradient(180deg, var(--harbour) 0%, var(--harbour) 78%, var(--deep) 100%);
+    color: var(--chalk);
+    font: 400 18px/1.35 "Barlow", "Segoe UI", sans-serif;
+  }
+  .frame { width: 1280px; height: 720px; padding: 30px 40px 22px; display: grid;
+           grid-template-rows: auto 1fr auto; row-gap: 20px; overflow: hidden; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+  h1 { margin: 0; font: 700 46px/1 "Barlow Condensed", sans-serif; letter-spacing: 0.2px; }
+  .sub { margin-top: 8px; color: var(--fog); font-size: 19px; }
+
+  /* The period selector is drawn as a cargo tag: the one thing users change. */
+  .tag { position: relative; background: var(--chalk); color: var(--harbour);
+         border-radius: 10px 10px 10px 34px; padding: 12px 22px 12px 50px; min-width: 330px; }
+  .tag::before { content: ""; position: absolute; left: 18px; top: 50%; width: 14px; height: 14px;
+                 margin-top: -7px; border-radius: 50%; background: var(--harbour); }
+  .tag label { display: block; font: 500 16px/1 "Barlow", sans-serif; color: #44596d; margin-bottom: 4px; }
+  .tag select { appearance: none; -webkit-appearance: none; border: 0; background: transparent;
+                font: 700 34px/1.05 "Barlow Condensed", sans-serif; color: var(--harbour);
+                padding: 0 26px 0 0; cursor: pointer;
+                background-image: linear-gradient(45deg, transparent 50%, var(--harbour) 50%),
+                                  linear-gradient(135deg, var(--harbour) 50%, transparent 50%);
+                background-position: right 8px center, right 1px center; background-size: 7px 7px; background-repeat: no-repeat; }
+  .tag select:focus-visible { outline: 3px solid var(--signal); outline-offset: 4px; border-radius: 4px; }
+
+  main { display: grid; grid-template-columns: 250px 1fr; column-gap: 36px; min-height: 0; }
+  .ledger { display: flex; flex-direction: column; justify-content: space-between; padding: 6px 0 4px;
+            border-right: 2px dashed #2a4b66; padding-right: 26px; }
+  .stat .k { color: var(--fog); font-size: 18px; }
+  .stat .v { font: 700 44px/1.05 "Barlow Condensed", sans-serif; margin-top: 2px; }
+
+  .yardwrap { display: flex; flex-direction: column; min-height: 0; }
+  .yard { flex: 1; display: grid; grid-auto-rows: 1fr; row-gap: 10px; padding-bottom: 10px; }
+  .row { display: grid; grid-template-columns: 172px 1fr 150px; align-items: center; column-gap: 16px; }
+  .name { font: 600 27px/1 "Barlow Condensed", sans-serif; white-space: nowrap; }
+  .val  { font: 700 28px/1 "Barlow Condensed", sans-serif; text-align: right; font-variant-numeric: tabular-nums; }
+  .berth { position: relative; height: 42px; background: var(--quay); border-radius: 3px; overflow: hidden; }
+  .box { position: absolute; inset: 0 auto 0 0; min-width: 14px;
+         /* corrugated walls, door lip, corner castings */
+         background-image:
+           repeating-linear-gradient(90deg, rgba(0,0,0,.20) 0 2px, rgba(255,255,255,.06) 2px 3px, transparent 3px 10px);
+         box-shadow: inset 0 3px 0 rgba(255,255,255,.18), inset 0 -4px 0 rgba(0,0,0,.28); }
+  .box::before, .box::after { content: ""; position: absolute; top: 0; bottom: 0; width: 6px; background: rgba(0,0,0,.32); }
+  .box::before { left: 0; }
+  .box::after { right: 0; }
+  .c0 { background-color: var(--rust); }
+  .c1 { background-color: var(--cobalt); }
+  .c2 { background-color: var(--signal); }
+  .c3 { background-color: var(--sea); }
+  .home { background-color: var(--steel); }
+  /* The home market runs off the quay: its far end is cut, not capped. */
+  .home::after { display: none; }
+  .cut { position: absolute; right: -2px; top: 0; bottom: 0; width: 30px;
+         background: repeating-linear-gradient(135deg, var(--harbour) 0 6px, transparent 6px 12px); }
+  .note { color: var(--fog); font-size: 17px; margin-top: 2px; }
+
+  footer { display: flex; justify-content: space-between; color: #7f95aa; font-size: 15px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header>
+    <div>
+      <h1>Where should the next campaign ship?</h1>
+      <div class="sub">Net sales by destination market, in GBP, from the online retailer's own invoices</div>
+    </div>
+    <div class="tag">
+      <label for="period">Period</label>
+      <select id="period" aria-label="Analysis period"></select>
+    </div>
+  </header>
+
+  <main>
+    <aside class="ledger" aria-label="Totals for the period">
+      <div class="stat"><div class="k">Net sales, all markets</div><div class="v" id="k-net"></div></div>
+      <div class="stat"><div class="k">Sales invoices</div><div class="v" id="k-inv"></div></div>
+      <div class="stat"><div class="k">Markets with sales</div><div class="v" id="k-mkt"></div></div>
+    </aside>
+    <section class="yardwrap" aria-label="Top 8 markets by net sales">
+      <div class="yard" id="yard"></div>
+      <div class="note" id="note"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Top 8 markets by net sales. Container length is to scale except the home market.</span>
+    <span>Data: UCI Online Retail (Chen, 2015), CC BY 4.0</span>
+  </footer>
+</div>
+<script>
+// Renders from /api/dashboard (live app) or window.DASHBOARD_DATA (frame renderer).
+const fmt = (n) => "£" + Math.round(n).toLocaleString("en-GB");
+const HOME = "United Kingdom";
+
+async function load(periodKey) {
+  const data = window.DASHBOARD_DATA || await (await fetch("/api/dashboard")).json();
+  const sel = document.getElementById("period");
+  if (!sel.options.length) {
+    for (const [key, p] of Object.entries(data.periods)) sel.add(new Option(p.label, key));
+    sel.onchange = () => render(data, sel.value);
+  }
+  sel.value = periodKey || data.default;
+  render(data, sel.value);
+}
+
+function render(data, key) {
+  const p = data.periods[key];
+  document.getElementById("k-net").textContent = fmt(p.total_net);
+  document.getElementById("k-inv").textContent = p.total_invoices.toLocaleString("en-GB");
+  document.getElementById("k-mkt").textContent = p.markets_with_sales;
+  const top = p.markets.slice(0, 8);
+  const abroad = top.filter(m => m.country !== HOME);
+  const scale = Math.max(...abroad.map(m => m.net_sales));
+  let i = 0;
+  document.getElementById("yard").innerHTML = top.map(m => {
+    const home = m.country === HOME;
+    const w = home ? 104 : Math.max(2, 100 * m.net_sales / scale);
+    const cls = home ? "home" : `c${i++ % 4}`;
+    return `<div class="row"><div class="name">${m.country}</div>
+      <div class="berth"><div class="box ${cls}" style="width:${w}%"></div>${home ? '<div class="cut"></div>' : ""}</div>
+      <div class="val">${fmt(m.net_sales)}</div></div>`;
+  }).join("");
+  const uk = top.find(m => m.country === HOME);
+  document.getElementById("note").textContent = uk
+    ? `The United Kingdom is cut off at the edge: it sold about ${Math.round(uk.net_sales / scale)} times the next market.`
+    : "";
+  window.CURRENT_PERIOD = key;
+}
+
+load(new URLSearchParams(location.search).get("period"));
+</script>
+</body>
+</html>

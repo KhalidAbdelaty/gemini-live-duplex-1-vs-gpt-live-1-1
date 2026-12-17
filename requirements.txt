@@ -1,0 +1,14 @@
+# Tested on Python 3.11.9. Versions are the ones that ran the recorded sessions.
+google-genai==3.11.1
+openai==3.72.0
+duckdb==2.0.1
+fastapi==0.168.3
+uvicorn==0.58.0
+python-dotenv==1.2.4
+pandas==3.1.2
+openpyxl==3.1.5
+numpy==2.4.6
+matplotlib==3.11.2
+websockets==17.4
+pillow==13.0.0
+# Only needed to re-render the dashboard frames: pip install playwright && playwright install chromium
